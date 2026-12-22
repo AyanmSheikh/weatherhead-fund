@@ -1,0 +1,118 @@
+/* Leadership dropdown shared by the site navigation. */
+.nav-dropdown { position: relative; }
+.nav-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 190px;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: #fff;
+    border: 1px solid rgba(8, 46, 78, .12);
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(8, 46, 78, .16);
+    z-index: 1000;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+.nav-dropdown-menu a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 6px;
+    color: var(--color-primary, #082E4E);
+    text-decoration: none;
+    white-space: nowrap;
+}
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a:focus-visible { background: rgba(134, 187, 216, .18); }
+@media (max-width: 768px) {
+    .nav-dropdown-menu {
+        position: static;
+        transform: none;
+        width: 100%;
+        min-width: 0;
+        margin: 4px 0 0;
+        box-shadow: none;
+        border: 0;
+        border-radius: 0;
+        background: rgba(255, 255, 255, .08);
+    }
+    .nav-dropdown-menu a { color: inherit; padding-left: 24px; }
+}
+
+/* Visible links between the two leadership pages */
+.leadership-switcher { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 32px; }
+.leadership-switcher a { padding: 10px 16px; border: 1px solid #a7bbc7; border-radius: 6px; color: #082e4e; font-weight: 700; text-decoration: none; }
+.leadership-switcher a[aria-current="page"] { background: #082e4e; border-color: #082e4e; color: #fff; }
+.leadership-switcher a:hover { border-color: #145779; }
+.leadership-switcher a:focus-visible, .nav-dropdown a:focus-visible { outline: 2px solid #356b86; outline-offset: 3px; }
+.nav-dropdown-menu { top: 100%; }
+@media(max-width: 768px) {
+  .navbar .nav-menu { overflow-y: auto; justify-content: flex-start; padding-top: 24px; padding-bottom: 24px; }
+  .nav-dropdown .nav-dropdown-menu { display: block; position: static; transform: none; padding: 4px; margin: 6px auto 0; background: #eef3f6; }
+  .nav-dropdown .nav-dropdown-menu a { text-align: center; padding: 8px 12px; color: #082e4e; }
+}
+
+.navbar button.nav-toggle { background: transparent; border: 0; padding: 10px; }
+
+.team-page .leadership-switcher { margin-top: 16px; margin-bottom: 22px; }
+
+/* Page heading: same style as the home page sections, sitting closer to its surroundings */
+.content-section.team-page { padding-top: 28px; }
+.team-page > h1 { font-size: clamp(2.3rem, 5vw, 4.7rem); letter-spacing: -.045em; line-height: 1.03; color: #082e4e; margin: 0 0 10px; }
+.team-page > h1 + .leadership-switcher { margin-top: 0; }
+
+/* Leadership cards: name and position close together, rows a little tighter */
+.team-page .team-card, .team-page .sector-grid .team-card { grid-template-rows: auto auto auto; align-content: start; }
+.team-page .team-card h3 { line-height: 1.25; }
+.team-page .team-card .team-role, .team-page .sector-grid .team-card .team-role { margin: 3px 0 0 !important; line-height: 1.4; }
+.team-page .team-grid { row-gap: 24px; }
+@media (max-width: 768px) { .team-page .team-grid { row-gap: 18px; } }
+.team-page .team-card .team-role { text-wrap: balance; }
+
+/* Previous boards: no short line under the title, photos close to the term */
+.team-page .team-section-title { display: block; margin-bottom: 4px; }
+.team-page .team-section-title::after { display: none; }
+.team-page .previous-leadership { margin-top: 36px; padding-top: 24px; }
+.team-page .previous-term { margin-bottom: 10px; }
+
+/* Names and positions slightly closer, everywhere on these pages */
+.team-page .team-image { margin-bottom: 8px; }
+.team-page .team-card h3 { line-height: 1.2; }
+.team-page .team-card .team-role, .team-page .sector-grid .team-card .team-role { margin-top: 1px !important; line-height: 1.35; }
+.team-page .previous-leadership .team-grid { row-gap: 24px !important; }
+
+/* Every name: same size, centered under its photo, level with the others in its row */
+.team-page .team-grid.exec-grid, .team-page .team-grid.sector-grid { align-items: start; }
+.team-page .team-grid .team-card { text-align: center; justify-items: stretch; }
+.team-page .team-grid .team-card h3 { display: block; margin: 0 !important; padding: 0; font-size: 1.05rem; font-weight: 400; line-height: 1.2; letter-spacing: normal; text-align: center; }
+.team-page .team-grid .team-card h3 a { font: inherit; letter-spacing: inherit; }
+.team-page .team-grid .team-card .team-role { display: block; text-align: center; font-size: .85rem; }
+
+/* Every photo the same size, current and previous */
+.team-page .team-grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; column-gap: 40px !important; }
+@media (max-width: 900px) { .team-page .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; column-gap: 18px !important; } }
+.team-page .team-grid .team-card { grid-template-columns: minmax(0, 1fr); min-width: 0; }
+@media (max-width: 600px) { .team-page .team-grid .team-card .team-role { font-size: .74rem; letter-spacing: .4px; } }
+
+/* Previous boards open on click */
+.team-page .previous-leadership:has(> .previous-board) { margin-top: 0; padding-top: 0; }
+.team-page .previous-leadership:has(> .team-section-title) { margin-top: 36px; padding-top: 24px; }
+.previous-board > summary { display: flex; align-items: center; justify-content: space-between; padding: 14px 4px; cursor: pointer; list-style: none; }
+.previous-board > summary::-webkit-details-marker { display: none; }
+.previous-board > summary::after { content: ''; flex: none; width: 10px; height: 10px; margin: 0 6px 4px 12px; border: solid #33658a; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s ease; }
+.previous-board[open] > summary::after { transform: rotate(225deg); margin-bottom: -4px; }
+.previous-board > summary:hover .previous-term { color: #33658a; }
+.previous-board > summary:focus-visible { outline: 2px solid #356b86; outline-offset: 2px; border-radius: 6px; }
+.team-page .previous-board .previous-term { margin: 0; }
+.previous-board > .team-grid { padding-bottom: 28px; }
+
+/* Same spacing on Executive Board and Vertical Heads */
+.team-page > .team-grid { margin-bottom: 0 !important; }
+.team-page .team-grid { row-gap: 24px !important; }
+@media (max-width: 768px) { .team-page .team-grid { row-gap: 18px !important; } }
+.team-page > .team-grid + .team-grid { margin-top: 24px; }
+@media (max-width: 768px) { .team-page > .team-grid + .team-grid { margin-top: 18px; } }

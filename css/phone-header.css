@@ -1,0 +1,39 @@
+/* Phones: smaller top bar on every page, and the home page photo area */
+@media (max-width: 760px) {
+  /* Slimmer bar. Page padding, scroll offsets and the open menu all follow --nav-height. */
+  :root { --nav-height: 56px; }
+  .navbar { padding: 0 12px 0 24px; }
+  .navbar .nav-logo img { height: 34px; }
+  .navbar .nav-toggle.nav-toggle, .navbar button.nav-toggle.nav-toggle { box-sizing: border-box; width: 44px; height: 44px; padding: 0; gap: 6px; align-items: center; justify-content: center; }
+  .navbar .nav-toggle span { width: 22px; height: 1.5px; border-radius: 2px; background: #082e4e; transition: transform .25s ease, opacity .15s ease; }
+  /* Open menu: the three lines become a close mark */
+  .navbar .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+  .navbar .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .navbar .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+  /* Open menu starts right under the bar on every page, so the logo and icon stay usable */
+  .navbar .nav-menu { top: var(--nav-height); height: calc(100vh - var(--nav-height)); height: calc(100dvh - var(--nav-height)); padding: 20px; gap: 22px; justify-content: flex-start; overflow-y: auto; }
+
+  /* These pages had the old 80px bar built into their top spacing; same space below the bar as before */
+  main.partner-page { padding-top: calc(var(--nav-height) + 45px); }
+  main.join-clean { padding-top: calc(var(--nav-height) + 50px); }
+  main.profile-page { margin-top: calc(var(--nav-height) + 70px); }
+
+  /* Group photo: drawn just wide enough for the whole group, with the top 18% (plain brick) cut off.
+     On the smallest phones the crop comes off the right side. */
+  .landing-page { padding-top: var(--nav-height); }
+  .home-hero { --photo-height: max(276px, 67vw); height: calc(var(--photo-height) * .82); padding-top: 0; padding-right: 24px; padding-bottom: 12px; }
+  .home-hero .home-hero-photo { top: auto; bottom: 0; height: var(--photo-height); object-position: max(-27px, 50%) 100%; }
+
+  /* Title, line and button sit low, below the faces */
+  .home-hero .home-hero-content { top: 0; }
+  .home-hero .landing-title { font-size: min(7.2vw, 2.9rem); line-height: 1; margin-bottom: calc(7.5px - .13em); }
+  .home-hero .home-hero-deck { font-size: clamp(11px, 1.9vw, 14px); line-height: 1.35; letter-spacing: -.02em; margin-right: -12px; }
+  .home-hero .home-hero-actions { margin-top: 7px; }
+  .home-hero .home-button { position: relative; min-width: 0; min-height: 31px; padding: 0 14px; font-size: 12px; line-height: 1.3; }
+  /* Invisible 44px tall tap area */
+  .home-hero .home-button::after { content: ""; position: absolute; inset: -6.5px 0; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .navbar .nav-toggle span { transition: none; } }
+@media (max-width: 640px) { main.profile-page { margin-top: calc(var(--nav-height) + 30px); } }
+@media (max-width: 480px) { .home-hero { padding-left: 24px; } }

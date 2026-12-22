@@ -1,0 +1,52 @@
+/* What members say: one quote at a time, photo on the right */
+.home-journey .quote-rotator { margin-top: 24px; background: #fff; border: 1px solid #ccd5d7; border-radius: 12px; padding: 26px 30px 18px; }
+.quote-slides { display: grid; }
+.quote-slide { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; margin: 0; opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility 0s linear .6s; }
+.quote-slide.is-active { opacity: 1; visibility: visible; transition: opacity .6s ease; }
+.quote-slide blockquote { margin: 0 0 16px; font-size: 1.2rem; font-style: italic; line-height: 1.55; color: #333; text-wrap: pretty; }
+.quote-slide figcaption strong { display: block; font-size: 1.05rem; color: #082e4e; }
+.quote-slide figcaption span { font-size: .92rem; color: #33658a; }
+.quote-slide img { width: 136px; height: 170px; object-fit: cover; object-position: center top; border-radius: 12px; filter: grayscale(1); }
+.quote-dots { display: flex; justify-content: center; gap: 4px; margin-top: 10px; }
+.quote-dots button { width: 28px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.quote-dots button::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: #b9c8d1; }
+.quote-dots button[aria-current="true"]::before { background: #082e4e; }
+.quote-dots button:hover::before { background: #33658a; }
+.quote-dots button:focus-visible { outline: 2px solid #356b86; border-radius: 6px; }
+@media (max-width: 760px) {
+  .home-journey .quote-rotator { padding: 20px 18px 12px; }
+  .quote-slide { gap: 14px; align-items: start; }
+  .quote-slide blockquote { font-size: 1rem; line-height: 1.5; }
+  .quote-slide img { width: 76px; height: 95px; border-radius: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .quote-slide, .quote-slide.is-active { transition: none; } }
+.quote-slide figcaption strong, .quote-slide figcaption span { line-height: 1.3; }
+/* Larger portrait, larger short quote */
+.quote-slide img { width: 208px; height: 260px; border-radius: 16px; }
+.quote-slide blockquote { font-size: 1.5rem; line-height: 1.45; }
+@media (max-width: 760px) {
+  .quote-slide { grid-template-columns: minmax(0, 1fr) 120px; align-items: center; }
+  .quote-slide img { width: 120px; height: 150px; border-radius: 12px; }
+  .quote-slide blockquote { font-size: 1.05rem; line-height: 1.4; }
+}
+/* Photo on the left, quote on the right */
+.quote-slide { grid-template-columns: auto minmax(0, 1fr); }
+.quote-slide img { order: -1; }
+@media (max-width: 760px) { .quote-slide { grid-template-columns: 120px minmax(0, 1fr); } }
+/* Quote, name and role stay in the same place as the quotes change */
+.quote-text { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; padding: 20px 0; box-sizing: border-box; }
+.quote-slide figcaption span { display: block; }
+@media (max-width: 760px) {
+  .quote-text { padding: 0; }
+  .quote-slide figcaption { min-height: 5.5em; }
+}
+/* Phones: photo above the quote so the quote uses the full width */
+@media (max-width: 640px) {
+  .quote-slide { grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: start; }
+  .quote-slide img { width: 88px; height: 110px; border-radius: 10px; }
+  .quote-slide blockquote { font-size: 1rem; line-height: 1.5; }
+  .quote-slide figcaption { min-height: 0; }
+  .quote-slide { align-content: start; }
+  .quote-text { display: block; padding: 0; }
+  .quote-slide blockquote { margin: 0 0 14px; }
+}

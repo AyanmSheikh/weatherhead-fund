@@ -1,0 +1,51 @@
+/* Early internships: firm cards that show faces with the cursor and open a window of people */
+.firm-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.firm-card { position: relative; display: flex; align-items: flex-start; justify-content: center; height: 158px; min-width: 0; padding: 16px; font: inherit; background: #fff; border: 1px solid #cbd5d7; border-radius: 12px; cursor: pointer; overflow: hidden; }
+.firm-card:hover, .firm-card:focus-visible { border-color: #082e4e; }
+.firm-card:focus-visible { outline: 2px solid #356b86; outline-offset: 3px; }
+.landing-page .home-career .firm-card .placement-mark { display: flex; align-items: center; justify-content: center; width: 100%; height: 82px; transition: transform .25s ease; }
+.landing-page .home-career .firm-card .placement-mark img { max-width: 100%; max-height: 54px; }
+.firm-count, .firm-faces { position: absolute; left: 0; right: 0; transition: opacity .25s ease; }
+.firm-count { bottom: 20px; text-align: center; font-size: .95rem; color: #33658a; }
+.firm-faces { bottom: 14px; display: flex; justify-content: center; gap: 4px; opacity: 0; }
+.firm-faces > * { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #e5e5e5; }
+.firm-faces img { display: block; object-fit: cover; }
+.firm-faces span { display: grid; place-items: center; font-size: .85rem; color: #436275; }
+.firm-faces .more { background: #082e4e; color: #fff; }
+.firm-card:hover .firm-faces, .firm-card:focus-visible .firm-faces { opacity: 1; }
+.firm-card:hover .firm-count, .firm-card:focus-visible .firm-count { opacity: 0; }
+.firm-card:hover .placement-mark, .firm-card:focus-visible .placement-mark { transform: translateY(-9px) scale(.92); }
+.firm-dialog { width: min(700px, 92vw); max-height: 88vh; margin: auto; padding: 30px; border: 0; border-radius: 16px; background: #fff; overflow-y: auto; }
+.firm-dialog::backdrop { background: rgba(8, 46, 78, .6); }
+.landing-page .home-career .firm-dialog .placement-mark { display: flex; justify-content: center; align-items: center; height: 60px; padding: 0 40px; }
+.firm-close { position: absolute; top: 12px; right: 14px; width: 44px; height: 44px; border: 0; background: none; font-size: 1.8rem; line-height: 1; color: #082e4e; cursor: pointer; }
+.home-career .firm-dialog .placement-members { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 22px 0 0; border: 0; }
+.home-career .firm-dialog .placement-person { width: 104px; padding: 0; gap: 6px; line-height: 1.2; justify-content: flex-start; }
+.home-career .firm-dialog .placement-person img, .home-career .firm-dialog .placement-initials { width: 100px; height: 125px; border-radius: 12px; }
+@media (max-width: 1000px) { .firm-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .firm-cards { gap: 10px; }
+  .firm-card { height: 134px; padding: 12px 10px; }
+  .landing-page .home-career .firm-card .placement-mark { height: 66px; }
+  .firm-faces { bottom: 12px; gap: 0; }
+  .firm-faces > * { width: 34px; height: 34px; border: 2px solid #fff; box-sizing: border-box; margin-left: -6px; font-size: .7rem; }
+  .firm-faces > :first-child { margin-left: 0; }
+  .firm-faces span { font-size: .7rem; }
+  .firm-dialog { padding: 24px 16px; }
+  .home-career .firm-dialog .placement-members { gap: 14px 10px; }
+  .home-career .firm-dialog .placement-person { width: 90px; }
+  .home-career .firm-dialog .placement-person img, .home-career .firm-dialog .placement-initials { width: 84px; height: 105px; }
+}
+/* Touch screens have no cursor, so the faces always show */
+@media (hover: none) { .firm-faces { opacity: 1; } .firm-count { display: none; } }
+/* Larger photos in the window, with every name on one line */
+.firm-dialog { width: min(920px, 94vw); }
+.home-career .firm-dialog .placement-members { gap: 22px 20px; }
+.home-career .firm-dialog .placement-person { width: 152px; gap: 8px; }
+.home-career .firm-dialog .placement-person strong { white-space: nowrap; }
+.home-career .firm-dialog .placement-person img, .home-career .firm-dialog .placement-initials { width: 148px; height: 185px; }
+@media (max-width: 760px) {
+  .home-career .firm-dialog .placement-members { gap: 16px 12px; }
+  .home-career .firm-dialog .placement-person { width: 138px; }
+  .home-career .firm-dialog .placement-person img, .home-career .firm-dialog .placement-initials { width: 132px; height: 165px; }
+}

@@ -1,0 +1,48 @@
+/* Phones: alumni logos at one even size with tighter gaps (home page) */
+@media (max-width: 640px) {
+  /* Six half-columns: three boxes a row, and the last two centered */
+  .landing-placements-logos {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 9px;
+  }
+  .landing-placement-tile { grid-column: span 2; }
+  .landing-placement-tile:nth-child(19):nth-last-child(2) { grid-column: 2 / span 2; }
+  .landing-placement-tile:nth-child(20):last-child { grid-column: 4 / span 2; }
+
+  /* Every box is the same height, whatever logo it holds */
+  .landing-placement-tile {
+    min-height: 0;
+    padding: 0;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+
+  /* Each logo's width, as a share of its box, set by eye and by measured ink:
+     compact marks are narrower, long wordmarks wider */
+  .landing-placement-tile img[alt] {
+    width: var(--logo-width, 65%);
+    max-width: 88%;
+    height: auto;
+    max-height: none;
+  }
+  .landing-placement-tile img[alt="Evercore"] { --logo-width: 79%; }
+  .landing-placement-tile img[alt="Centerview Partners"] { --logo-width: 85%; }
+  .landing-placement-tile img[alt="Morgan Stanley"] { --logo-width: 78%; }
+  .landing-placement-tile img[alt="Bank of America"] { --logo-width: 87%; }
+  .landing-placement-tile img[alt="Perella Weinberg Partners"] { --logo-width: 68%; }
+  .landing-placement-tile img[alt="Moelis"] { --logo-width: 58%; }
+  .landing-placement-tile img[alt="Guggenheim Partners"] { --logo-width: 86%; }
+  .landing-placement-tile img[alt="Houlihan Lokey"] { --logo-width: 62%; }
+  .landing-placement-tile img[alt="Raymond James"] { --logo-width: 84%; }
+  .landing-placement-tile img[alt="William Blair"] { --logo-width: 77%; }
+  .landing-placement-tile img[alt="Baird"] { --logo-width: 55%; }
+  .landing-placement-tile img[alt="Piper Sandler"] { --logo-width: 81%; }
+  .landing-placement-tile img[alt="Citi"] { --logo-width: 38%; }
+  .landing-placement-tile img[alt="Deutsche Bank"] { --logo-width: 73%; translate: -.5% 1%; }
+  .landing-placement-tile img[alt="KeyBanc Capital Markets"] { --logo-width: 57%; }
+  .landing-placement-tile img[alt="Nomura"] { --logo-width: 66%; }
+  .landing-placement-tile img[alt="Stifel"] { --logo-width: 59%; }
+  .landing-placement-tile img[alt="Shea & Company"] { --logo-width: 65%; }
+  .landing-placement-tile img[alt="UBS"] { --logo-width: 55%; }
+  .landing-placement-tile img[alt="Citizens"] { --logo-width: 76%; }
+}

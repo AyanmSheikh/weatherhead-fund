@@ -1,0 +1,338 @@
+/* Homepage art direction: editorial, people-first, and calm on scroll. */
+.home-hero{position:relative;min-height:min(850px,100vh);height:calc(100vh - 76px);overflow:hidden;display:flex;align-items:flex-end;padding:clamp(40px,8vw,116px);background:#082e4e;color:#fff}
+.home-hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%;filter:saturate(.82)}
+.home-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,28,46,.88) 0%,rgba(4,28,46,.62) 47%,rgba(4,28,46,.05) 100%),linear-gradient(0deg,rgba(4,28,46,.35),transparent 45%)}
+.home-hero-content{position:relative;z-index:1;max-width:760px;animation:home-rise .9s ease both}
+.home-eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:700;color:#a9d5ec;margin:0 0 22px}
+.home-hero .landing-title{font-size:clamp(3.1rem,7vw,6.7rem);line-height:.97;letter-spacing:-.045em;margin:0 0 22px;color:#fff;text-align:left}
+.home-hero .landing-title em{font-family:Georgia,serif;font-weight:400;color:#c9e6f3}
+.home-hero-deck{font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.65;max-width:590px;color:rgba(255,255,255,.88)}
+.home-hero-actions{display:flex;align-items:center;gap:28px;margin-top:30px}.home-button{display:inline-flex;gap:28px;align-items:center;padding:15px 20px;background:#fff;color:#082e4e;text-decoration:none;font-weight:700;border-radius:3px}.home-text-link{color:#fff;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:5px}
+.home-scroll-cue{position:absolute;z-index:1;right:clamp(28px,5vw,70px);bottom:34px;color:white;text-decoration:none;display:flex;align-items:center;gap:12px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.home-scroll-cue b{font-size:1.4rem;font-weight:400;animation:home-nudge 1.5s infinite}.home-hero-index{position:absolute;z-index:1;right:clamp(28px,5vw,70px);top:50%;writing-mode:vertical-rl;letter-spacing:.18em;font-size:.7rem;color:rgba(255,255,255,.8)}
+.landing-placements{position:relative;padding-top:72px!important;padding-bottom:72px!important;background:#f6f5f0}.landing-placements-heading h2{text-transform:uppercase;letter-spacing:.08em;font-size:clamp(1.2rem,2vw,1.65rem)}
+.showcase-block{max-width:1180px!important;margin:0 auto 96px!important;min-height:460px;align-items:stretch!important;border-radius:5px;overflow:hidden;background:#f3f4f3;box-shadow:0 24px 65px rgba(8,46,78,.1);opacity:0;transform:translateY(36px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.showcase-block.revealed{opacity:1;transform:translateY(0)}.showcase-block:nth-of-type(2){transition-delay:.1s}.showcase-block:nth-of-type(3){transition-delay:.18s}.showcase-block:nth-of-type(4){transition-delay:.26s}
+.showcase-media{flex:1 1 52%!important;min-height:460px!important;overflow:hidden!important}.showcase-media img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:grayscale(1);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s}.showcase-block:hover .showcase-media img{transform:scale(1.035);filter:grayscale(.15)}.showcase-copy{flex:1 1 48%!important;padding:clamp(30px,6vw,78px)!important;align-self:center}.showcase-copy h2{font-size:clamp(2.2rem,4vw,4rem)!important;letter-spacing:-.04em;line-height:1;margin:0 0 22px}.showcase-copy p:not(.home-eyebrow){max-width:430px;font-size:1.08rem;line-height:1.7;color:#405463}.showcase-copy a{display:inline-block;margin:8px 18px 0 0;font-weight:700;text-decoration:none;color:#0c5074;border-bottom:1px solid #7fa9ba;padding-bottom:4px}.showcase-copy a:hover{color:#147ca5}
+.landing-about-section{padding-top:110px!important}.landing-about-section>h1{font-size:clamp(2.3rem,4vw,4rem);letter-spacing:-.04em}.about-full-image img{border-radius:4px}.about-stats-band{background:#082e4e;color:#fff}
+@keyframes home-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes home-nudge{50%{transform:translateY(5px)}}
+@media(max-width:760px){.home-hero{height:80vh;min-height:640px;padding:32px 25px 94px}.home-hero-photo{object-position:54% center}.home-hero-shade{background:linear-gradient(90deg,rgba(4,28,46,.8),rgba(4,28,46,.26)),linear-gradient(0deg,rgba(4,28,46,.45),transparent 55%)}.home-hero-index{display:none}.home-hero-actions{gap:18px;flex-wrap:wrap}.home-scroll-cue{right:25px}.showcase-block{display:flex!important;flex-direction:column!important;margin:0 18px 42px!important;min-height:0}.showcase-block.showcase-left{flex-direction:column!important}.showcase-media{flex:auto!important;width:100%;min-height:300px!important;height:48vw!important;max-height:420px}.showcase-copy{padding:30px 26px 36px!important}.landing-placements{padding:48px 18px!important}}
+@media(prefers-reduced-motion:reduce){.home-hero-content,.home-scroll-cue b{animation:none}.showcase-block,.showcase-media img{transition:none}.showcase-block{opacity:1;transform:none}}
+
+/* Homepage refinements and direct route to sophomore internship placements */
+.home-hero-photo { transform: scale(1.02); object-position: center 32%; }
+.placement-actions { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:12px 34px; margin-top:24px; }
+.cleveland-placement-link { display:inline-flex; align-items:center; gap:10px; padding:12px 16px; color:#082e4e; border:1px solid rgba(8,46,78,.32); border-radius:3px; text-decoration:none; font-weight:700; }
+.cleveland-placement-link:hover { background:#082e4e; color:#fff; }
+@media(max-width:760px){.home-hero-photo{transform:scale(1.01);object-position:54% center}.placement-actions{gap:14px}}
+
+.home-hero .landing-title{font-family:var(--font-sans);font-weight:700;line-height:1.02;letter-spacing:-.035em;max-width:700px}
+/* Member development and community */
+.home-journey{background:#f7f6f1;color:#082e4e;padding:clamp(60px,8vw,120px) max(6vw,24px)}
+.journey-intro,.journey-steps,.journey-path,.journey-community{max-width:1180px;margin:0 auto}
+.journey-intro{max-width:1180px;margin-bottom:50px}.home-journey .home-eyebrow{color:#356b86;margin-bottom:14px}
+.home-journey h2{font-size:clamp(2.3rem,5vw,4.7rem);letter-spacing:-.045em;line-height:1.03;max-width:800px;margin:0 0 22px}
+.home-journey p:not(.home-eyebrow){font-size:1.12rem;line-height:1.65;color:#405463;max-width:660px}
+.home-journey a{display:inline-block;color:#145779;font-weight:700;text-decoration:none;border-bottom:1px solid #82a5b6;padding-bottom:4px;margin-top:12px}
+.journey-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.journey-step{border:1px solid #ccd5d7;background:#fff;border-radius:12px;overflow:hidden;padding:clamp(22px,3vw,38px)}
+.journey-number{font-size:clamp(3rem,6vw,6rem);letter-spacing:-.07em;line-height:1;display:block;color:#86acc0;font-weight:700;margin-bottom:32px}.journey-step h3,.community-grid h3{font-size:1.65rem;line-height:1.15;margin:0 0 12px}
+.journey-path{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:14px;background:#082e4e;color:white;margin-top:clamp(55px,8vw,110px);min-height:360px}.journey-path-copy{padding:clamp(30px,5vw,72px)}.journey-path .home-eyebrow,.journey-path a{color:#b9dcea}.journey-path p:not(.home-eyebrow){color:#e2edf2}.journey-path img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.journey-community{margin-top:clamp(60px,8vw,115px)}.community-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.community-grid article{background:white;border:1px solid #ccd5d7;border-radius:12px;overflow:hidden;padding:0 25px 28px}.community-art{height:170px;margin:0 -25px 24px;display:grid;place-items:center;background:#dce8ec;color:#356b86}.community-alumni{font:italic 100px Georgia,serif;background:repeating-linear-gradient(135deg,#dce8ec,#dce8ec 18px,#c9dce4 18px,#c9dce4 19px)}.speaker-placeholder{background:#e8e6df;border-bottom:1px dashed #9eaaa9;text-align:center;font-size:.85rem;color:#536673}
+.journey-motion .journey-step,.journey-motion .journey-path{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}.journey-motion .revealed{opacity:1;transform:none}
+@media(max-width:760px){.journey-steps,.journey-path,.community-grid{grid-template-columns:1fr}.journey-number{margin-bottom:16px}.journey-path img{max-height:260px;min-height:0}}
+@media(prefers-reduced-motion:reduce){.journey-motion .journey-step,.journey-motion .journey-path{opacity:1;transform:none;transition:none}}
+.community-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.community-grid{grid-template-columns:1fr}}
+
+/* Keep the fund name on one line across screen sizes. */
+.home-hero-content{max-width:100%}
+.home-hero .landing-title{font-size:clamp(1.4rem,5.5vw,5.5rem);max-width:none;white-space:nowrap}
+@media(max-width:760px){.home-hero .landing-title{font-size:clamp(1.4rem,6.4vw,3rem)}}
+/* Portraits introduce the people behind the Fund's sector teams. */
+.journey-step .journey-portrait,.community-grid .community-portrait{display:flex;align-items:center;gap:12px;text-decoration:none;border:0;padding:0;margin:0 0 22px;color:#31566b;font-size:.85rem;font-weight:700}
+.journey-portrait img,.community-portrait img{width:68px;height:85px;object-fit:cover;object-position:center top;border-radius:6px;filter:grayscale(1);flex:none}
+.community-grid .community-portrait{margin:24px 0;min-height:85px}
+@media(max-width:760px){.journey-portrait img,.community-portrait img{width:58px;height:73px}}
+.home-internship-success{max-width:1180px;margin:clamp(70px,9vw,125px) auto 0;padding-top:clamp(40px,5vw,70px);border-top:1px solid #ccd5d7}
+.home-internship-success .success-metrics,.home-internship-success .testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0}
+.home-internship-success .metric-card,.home-internship-success .testimonial-card{background:#fff;border:1px solid #ccd5d7;border-radius:12px;padding:clamp(20px,3vw,34px)}
+.home-internship-success .metric-card h3{font-size:clamp(2rem,4vw,3.5rem);color:#356b86;line-height:1.1}
+.home-internship-success h2{margin-bottom:14px}.home-internship-success h3{margin-bottom:10px}
+.home-internship-success .testimonial-card{display:flex;flex-direction:column;gap:22px}.home-internship-success .testimonial-quote{font-style:italic;line-height:1.65;flex:1;color:#405463}
+.home-internship-success .testimonial-author{display:flex;align-items:center;gap:12px}.home-internship-success .testimonial-author img{width:48px;height:48px;object-fit:cover;border-radius:50%}.home-internship-success .testimonial-info p{font-size:.8rem;color:#356b86}
+@media(max-width:760px){.home-internship-success .success-metrics,.home-internship-success .testimonial-grid{grid-template-columns:1fr}}
+.home-internship-success .testimonial-author img{width:64px;height:80px;object-fit:cover;object-position:center top;border-radius:6px;filter:grayscale(1)}
+.home-internship-success .testimonial-card{min-width:0}
+.home-internship-success .testimonial-author img{width:80px;height:100px;flex:0 0 80px;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:6px;filter:grayscale(1)}
+.home-internship-success .testimonial-author{align-items:center;gap:16px}
+
+.home-internship-success .testimonial-card{justify-content:flex-start;align-items:stretch}
+.home-internship-success .testimonial-quote{margin:0;align-self:stretch}
+
+/* Match Shilpi's portrait framing to the adjacent testimonial. */
+.home-internship-success .testimonial-shilpi-portrait{display:block;width:80px;height:100px;flex:0 0 80px;overflow:hidden;border-radius:6px}
+.home-internship-success .testimonial-shilpi-portrait img{display:block;transform:scale(1.2);transform-origin:50% 45%}
+/* Bring the member experience closer to the placements section. */
+.landing-placements{padding-bottom:24px!important}
+.home-journey{padding-top:clamp(28px,3vw,48px)}
+
+.journey-community h2{max-width:none;text-wrap:balance}
+.journey-community .community-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.community-grid .community-photo{display:block;width:calc(100% + 50px);aspect-ratio:16/9;object-fit:cover;object-position:center 45%;margin:0 -25px 24px}
+@media(max-width:760px){.journey-community .community-grid{grid-template-columns:1fr}}
+
+/* Community photos and cards stay visible at every scroll position. */
+.journey-community,.journey-community .community-grid article{opacity:1!important;visibility:visible!important}
+
+.community-image-wrap{position:relative;margin:0 -25px 24px;overflow:hidden}
+.community-grid .community-image-wrap .community-photo{width:100%;margin:0;transition:transform .45s ease}
+.community-event:hover .community-image-wrap .community-photo{transform:scale(1.025)}
+.community-tag{position:absolute;left:14px;bottom:14px;background:#082e4e;color:#fff;border-radius:4px;padding:6px 10px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.community-details{margin-top:16px;border-top:1px solid #d3dce1;padding-top:12px;color:#31566b}
+.community-details summary{cursor:pointer;font-weight:700}
+.community-participants{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.community-participants p{font-size:.9rem;margin:0;color:#536673}
+.community-participants a{display:flex;align-items:center;gap:8px;border:0;margin:0;padding:0}
+.community-participants img{width:42px;height:52px;object-fit:cover;border-radius:5px;filter:grayscale(1)}
+.community-source{font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.community-grid .community-image-wrap .community-photo{transition:none}.community-event:hover .community-image-wrap .community-photo{transform:none}}
+
+.community-alumni-placeholder{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:72px}
+.community-alumni-placeholder span{display:grid;place-items:center;width:48px;height:58px;border-radius:6px;background:#e6ecef}
+.community-alumni-placeholder svg{width:34px;height:34px;fill:#91a5b1}
+.community-alumni-placeholder small{font-size:.74rem;color:#536673}
+
+.community-participants{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.community-participant{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:.78rem;font-weight:700;color:#31566b}
+.community-participant img,.community-speaker-bio img{width:56px;height:70px;object-fit:cover;object-position:center top;border-radius:6px;filter:grayscale(1)}
+.community-speaker-bio{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.community-speaker-bio img{flex:none}
+.community-speaker-bio h3{margin:0 0 4px}
+.community-speaker-bio p{margin:0}
+
+/* Compact community features */
+.journey-community .community-grid { align-items: start; gap: 18px; }
+.journey-community .community-event { padding: 0 18px 16px; }
+.journey-community .community-image-wrap { margin: 0 -18px 14px; }
+.journey-community .community-image-wrap .community-photo { height: clamp(110px, 12vw, 175px); aspect-ratio: auto; }
+.journey-community .community-event h3 { font-size: 1.25rem; margin: 0 0 5px; }
+.journey-community .community-event p { font-size: .92rem; line-height: 1.45; margin: 0 0 8px; }
+.journey-community .community-speaker-bio { margin: 0; gap: 12px; }
+.journey-community .community-speaker-bio img { width: 44px; height: 50px; }
+.journey-community .community-participant img { width: 40px; height: 48px; }
+.journey-community .community-participants { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+@media(max-width:760px) {
+ .journey-community .community-grid { grid-template-columns: 1fr; }
+ .journey-community .community-image-wrap .community-photo { height: 145px; }
+}
+
+/* Keep testimonials close to the community cards. */
+.journey-community .community-grid { align-items: stretch; }
+.home-internship-success { margin-top: clamp(24px, 3vw, 44px); padding-top: clamp(20px, 2.5vw, 36px); }
+
+/* Consistent framing and typography for community stories. */
+.journey-community .community-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:20px; }
+.journey-community .community-event { min-width:0; padding:0; border:1px solid #ccd5d7; border-radius:12px; background:#fff; overflow:hidden; }
+.journey-community .community-image-wrap { margin:0; aspect-ratio:16/9; overflow:hidden; }
+.journey-community .community-image-wrap .community-photo { display:block; width:100%; height:100%; aspect-ratio:auto; object-fit:cover; object-position:center; margin:0; }
+.journey-community .community-card-content { padding:18px 20px 20px; }
+.journey-community .community-card-content .community-category { margin:0 0 6px; color:#356b86; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; line-height:1.3; }
+.journey-community .community-card-content h3 { color:#082e4e; font-size:1.35rem; line-height:1.2; margin:0 0 8px; }
+.journey-community .community-card-content > p:not(.community-category) { font-size:.95rem; line-height:1.5; margin:0; }
+.journey-community .community-participants { display:flex; flex-wrap:wrap; gap:12px 16px; margin-top:12px; padding-top:7px; border-top:1px solid #e1e6e8; }
+.journey-community .community-participant { flex-direction:row; gap:7px; text-align:left; }
+.journey-community .community-participant img { width:32px; height:38px; object-fit:cover; border-radius:4px; }
+.home-internship-success { margin-top:32px; padding-top:24px; }
+@media(max-width:760px) { .journey-community .community-grid { grid-template-columns:1fr; } }
+
+.journey-community .community-speaker-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:8px; }
+.journey-community .community-speaker-heading h3 { margin:0; }
+.journey-community .community-speaker-heading img { width:38px; height:46px; object-fit:cover; border-radius:5px; filter:grayscale(1); }
+
+.journey-community .community-participants { list-style:none; padding-left:0; }
+.journey-community .community-participant { list-style:none; }
+
+.journey-community .community-card-content h3 { font-size:clamp(1.05rem, 1.6vw, 1.35rem); }
+.journey-community .community-role { font-weight:700; color:#31566b; }
+.journey-community .community-ranking { font-size:.85rem; }
+@media(min-width:761px) {
+ .journey-community .community-card-content h3,
+ .journey-community .community-role { white-space:nowrap; }
+}
+
+.journey-community .community-participant small { display:block; font-size:.68rem; font-weight:400; color:#536673; margin-top:2px; }
+
+/* Community portraits share the same alignment and caption treatment. */
+.journey-community .community-card-content { display:flex; flex-direction:column; }
+.journey-community .community-card-content > p:not(.community-category) { min-height:3em; }
+.journey-community .community-participant { flex-direction:column; align-items:center; text-align:center; gap:5px; }
+.journey-community .community-participant img { width:48px; height:58px; object-fit:cover; }
+@media(max-width:760px) { .journey-community .community-card-content > p:not(.community-category) { min-height:0; } }
+
+.journey-community .community-bio { margin-top:14px; border-top:1px solid #e1e6e8; padding-top:10px; font-size:.9rem; }
+.journey-community .community-bio summary { cursor:pointer; font-weight:700; color:#31566b; }
+.journey-community .community-bio p { margin:8px 0; font-size:.9rem; line-height:1.5; }
+.journey-community .community-bio a { margin-top:0; }
+
+.journey-community .community-card-content { padding-top:12px; }
+.journey-community .community-card-content h3 { margin-bottom:5px; }
+.journey-community .community-participants { margin-top:8px; padding-top:5px; }
+
+/* Member experience */
+.home-journey .journey-intro { margin-bottom:24px; }
+.home-journey .journey-intro h2 { margin-bottom:10px; }
+.home-journey .journey-intro > p:not(.home-eyebrow) { margin:0; }
+.home-journey .journey-step { padding:clamp(20px,2.5vw,32px); display:flex; }
+.home-journey .journey-step > div { display:flex; flex-direction:column; width:100%; align-items:flex-start; }
+.home-journey .journey-step .home-eyebrow { margin:0 0 12px; }
+.home-journey .journey-step h3 { font-size:clamp(1.3rem,2vw,1.65rem); margin:0 0 8px; }
+.home-journey .journey-step p:not(.home-eyebrow) { font-size:1rem; margin:0 0 12px; }
+.home-journey .journey-step a { margin-top:auto; }
+
+/* Reduce section spacing while preserving the hero and image sizes. */
+.landing-page .landing-placements { padding-top: 52px !important; padding-bottom: 18px !important; }
+.landing-page .home-journey { padding-top: clamp(24px, 2.5vw, 40px); padding-bottom: clamp(32px, 5vw, 80px); }
+.landing-page .journey-community { margin-top: clamp(36px, 5vw, 76px); }
+.landing-page .journey-path { margin-top: clamp(36px, 5vw, 76px); }
+.landing-page .home-internship-success { margin-top: 24px; padding-top: 18px; }
+
+/* Same heading size and spacing for each home section */
+.home-journey .journey-community > h2 { margin-bottom: 10px; }
+.home-journey .journey-community > .community-intro { margin: 0 0 24px; }
+.home-journey .home-career .career-intro h2 { font-size: clamp(2.3rem, 5vw, 4.7rem); margin-bottom: 10px; }
+
+/* Section descriptions: one line when they fit, evenly split when they don't */
+.home-journey .home-career .career-intro { max-width: none; }
+.home-journey .journey-intro > p:not(.home-eyebrow),
+.home-journey .home-career .career-intro > p:not(.home-eyebrow),
+.home-journey .journey-community > .community-intro,
+.home-journey .home-internship-success > p { max-width: none; text-wrap: balance; }
+.home-journey .journey-step p:not(.home-eyebrow) { text-wrap: pretty; }
+
+/* Same divider line and spacing between every home section */
+.landing-page .home-journey { --section-gap: clamp(32px, 4.5vw, 60px); padding-top: calc(var(--section-gap) - 18px); }
+.landing-page .home-journey .journey-intro,
+.landing-page .home-journey .home-career,
+.landing-page .home-journey .journey-community,
+.landing-page .home-journey .home-internship-success { margin-top: var(--section-gap); padding-top: var(--section-gap); border-top: 1px solid #ccd5d7; }
+.landing-page .home-journey .journey-intro { margin-top: 0; }
+
+/* Home banner: keep the title, description and buttons close together */
+.home-hero .landing-title { margin-bottom: 8px; }
+.home-hero .home-hero-deck { line-height: 1.5; text-wrap: balance; }
+.home-hero .home-hero-actions { margin-top: 16px; }
+.home-hero .home-button { justify-content: center; min-width: 170px; padding: 9px 24px; }
+
+/* Home banner: one even blue over the whole photo */
+.home-hero .home-hero-shade { background: rgba(8, 46, 78, .6); }
+.home-hero .landing-title, .home-hero .home-hero-deck { text-shadow: 0 1px 10px rgba(4, 28, 46, .55); }
+.home-hero .home-hero-deck { color: #fff; }
+
+/* Firm logos */
+.landing-placement-tile img[alt="Moelis"] { max-width: 72%; max-height: 34px; }
+.home-career .placement-mark img[src*="Incline"] { max-width: 84%; max-height: 54px; }
+/* Eight internship firms: center the last two */
+@media (min-width: 761px) {
+  .landing-page .home-career .placement-gallery { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .landing-page .home-career .placement-firm { grid-column: span 2; }
+  .landing-page .home-career .placement-firm:nth-child(7):not([open]) { grid-column: 2 / span 2; }
+  .landing-page .home-career .placement-firm:last-child:not([open]) { grid-column: 4 / span 2; }
+  .landing-page .home-career .placement-firm[open] { grid-column: 1 / -1; }
+}
+@media (min-width: 761px) {
+  .landing-page .home-career .placement-firm:nth-child(7)[open] + .placement-firm:last-child:not([open]),
+  .landing-page .home-career .placement-firm:nth-child(7):not([open]):has(+ .placement-firm[open]) { grid-column: 3 / span 2; }
+}
+.landing-placement-tile img[alt="Houlihan Lokey"] { max-width: 88%; max-height: 48px; }
+
+/* Alumni heading: same style as the other home sections */
+.landing-page .landing-placements { padding-left: max(6vw, 24px) !important; padding-right: max(6vw, 24px) !important; text-align: left; }
+.landing-page .landing-placements-heading,
+.landing-page .landing-placements-logos { max-width: 1180px; }
+.landing-page .landing-placements-heading { margin: 0 auto 24px; }
+.landing-page .landing-placements-heading h2 { font-size: clamp(2.3rem, 5vw, 4.7rem); letter-spacing: -.045em; line-height: 1.03; text-transform: none; text-wrap: balance; color: #082e4e; }
+
+/* Internship logos: black and white, like the alumni logos */
+.landing-page .home-career .placement-mark img { filter: grayscale(100%); opacity: .82; }
+.landing-page .home-career .placement-mark img[src*="kirtland"] { width: auto; max-width: 84%; max-height: 62px; }
+.landing-page .home-career .placement-mark img[src*="copper-run"] { filter: grayscale(100%) contrast(1.7) brightness(.8); opacity: .9; }
+
+/* Names and titles slightly closer together */
+.landing-page .journey-community .community-participant { gap: 4px; line-height: 1.25; }
+.landing-page .journey-community .community-participant small { margin-top: 0; line-height: 1.25; }
+
+/* Hero text starts on the same left edge as every section below it. */
+.home-hero{padding-left:max(24px,6%,calc((100% - 1180px)/2))}
+
+/* What the Fund Is: short cards, no gap under the text. */
+.home-journey .journey-step p:not(.home-eyebrow){margin:0;text-wrap:balance}
+
+/* Industry professionals: speakers larger and lined up with the text above them */
+.landing-page .journey-community .community-card-content { padding: 18px 22px 22px; }
+.landing-page .journey-community .community-card-content > p { min-height: 0; text-wrap: balance; }
+.landing-page .journey-community .community-participants { margin-top: auto; padding-top: 16px; border-top: 0; gap: 14px 24px; }
+.landing-page .journey-community .community-participant { align-items: flex-start; text-align: left; gap: 8px; font-size: .95rem; }
+.landing-page .journey-community .community-participant img { width: 80px; height: 100px; border-radius: 8px; }
+.landing-page .journey-community .community-participant small { font-size: .82rem; margin-top: 2px; }
+@media (max-width: 760px) {
+  .landing-page .journey-community .community-participants { gap: 14px 16px; }
+  .landing-page .journey-community .community-participant { font-size: .88rem; }
+}
+
+/* Alumni description: same as the other home section descriptions */
+.landing-page .landing-placements-heading h2 { margin-bottom: 10px; }
+.landing-page .landing-placements-heading > p { max-width: none; margin: 0; font-size: 1.12rem; line-height: 1.65; color: #405463; text-align: left; text-wrap: balance; }
+
+/* Section headings stay on one line on computers and tablets */
+.home-journey h2 { max-width: none; }
+@media (min-width: 700px) { .home-journey h2 { white-space: nowrap; } }
+
+/* Top title in Bodoni MT; Bodoni Moda stands in on devices without it */
+.home-hero .landing-title { font-family: "Bodoni MT", "Bodoni Moda", "Bodoni 72", Didot, serif; font-weight: 900; letter-spacing: -.01em; }
+
+/* Line under the top title in Bodoni 72 (Macs and iPhones); Bodoni Moda stands in elsewhere */
+.home-hero .home-hero-deck { font-family: "Bodoni 72", "Bodoni Moda", "Bodoni MT", Didot, serif; }
+
+/* Title in Bodoni MT; Bodoni Moda stands in where it is not installed */
+.home-hero .landing-title { font-family: "Bodoni MT", "Bodoni Moda", Didot, serif; font-weight: 700; }
+.no-bodonimt .home-hero .landing-title { font-weight: 800; }
+.no-bodonimt .home-hero .title-w { margin-right: -.13em; }
+/* Line under the title, slightly larger */
+.home-hero .home-hero-deck { font-size: clamp(1rem, 1.5vw, 1.35rem); max-width: 760px; }
+
+/* Home section headings in Bodoni 72; Bodoni Moda stands in elsewhere */
+main h2, .home-internship-success h2, #landing-placements-title, #home-career-title { font-family: "Bodoni 72", "Bodoni Moda", Didot, serif; }
+/* A little more room between the title and the line under it */
+.home-hero .landing-title { margin-bottom: 18px; }
+/* Top title at regular weight, not bold */
+.home-hero .landing-title, .no-bodonimt .home-hero .landing-title { font-weight: 400; }
+/* Title block a little lower; less space above the Join the Fund button */
+.home-hero .home-hero-content { top: 28px; }
+.home-hero .home-hero-actions { margin-top: 10px; }
+.home-hero .landing-title { margin-bottom: 10px; }
+/* Even, tighter spacing: title, line under it, and button; block nudged up */
+.home-hero .landing-title { margin-bottom: max(7px, calc(19px - .17em)); }
+.home-hero .home-hero-actions { margin-top: 17px; }
+.home-hero .home-hero-content { top: 14px; }
+/* Section headings sit as close to their description as the top title does to its line (about 14px of visible space) */
+main section:not(.home-hero) h2, #landing-placements-title { margin-bottom: calc(16.8px - .229em) !important; line-height: 1.12 !important; font-size: clamp(2.05rem, 4.5vw, 4.2rem) !important; }
+main section:not(.home-hero) h2 + p, #landing-placements-title + p { margin-top: 0 !important; }
+/* Industry Leaders photos (KeyBanc and ITX) in black and white like the headshots */
+.journey-community .community-photo { filter: grayscale(1); }
+/* Firm descriptions under Industry Leaders fit on one line on computers */
+@media (min-width: 1260px) { .journey-community .community-card-content > p { white-space: nowrap !important; text-wrap: nowrap !important; font-size: .86rem !important; max-width: none !important; width: auto !important; } }
+@media (min-width: 1400px) { .journey-community .community-card-content > p { font-size: .9rem !important; } }
+/* Same gap above the internship cards as above the other sections' boxes */
+.home-journey .home-career .career-intro { margin-bottom: 24px; }
+/* Copper Run: lighter gray so the circle doesn't read as a dark blob */
+.landing-page .home-career .placement-mark img[src*="copper-run"] { filter: grayscale(100%) brightness(1.3) contrast(.9); opacity: .85; }
+/* Phones: shorter hero so more of the group photo shows; smaller line under the title */
+@media (max-width: 760px) {
+  .home-hero { height: 560px; min-height: 0; }
+  .home-hero .home-hero-photo { transform: none; object-position: 50% center; }
+  .home-hero .home-hero-deck { font-size: .9rem; }
+}
+/* Phones: zoom the group photo out further and sit it lower */
+@media (max-width: 760px) {
+  .home-hero { height: 500px; padding-bottom: 56px; }
+}
+/* Section headings break evenly, with no word left alone on the last line */
+main section:not(.home-hero) h2, #landing-placements-title { text-wrap: balance !important; }

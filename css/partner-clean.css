@@ -1,0 +1,20 @@
+
+.partner-page { max-width:1120px; margin:0 auto; padding:clamp(125px,14vw,185px) 24px 64px; color:#082e4e; }
+.partner-intro { padding-bottom:clamp(30px,5vw,60px); border-bottom:1px solid #d3dce1; }
+.partner-eyebrow { margin:0 0 12px; font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#356b86; }
+.partner-intro h1 { font-family:var(--font-sans); font-size:clamp(2.6rem,5.5vw,5rem); line-height:1.02; letter-spacing:-.04em; margin:0 0 16px; }
+.partner-intro > p:not(.partner-eyebrow) { max-width:650px; color:#405463; font-size:clamp(1.05rem,2vw,1.3rem); line-height:1.6; margin:0 0 22px; }
+.partner-button { display:inline-block; background:#082e4e; color:white; border-radius:6px; padding:13px 19px; font-weight:700; text-decoration:none; }
+.partner-email { display:inline-block; margin:10px 0 10px 16px; color:#356b86; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+.partner-options { padding-top:clamp(26px,4vw,48px); }
+.partner-options h2 { font-size:clamp(1.8rem,3vw,2.6rem); line-height:1.15; letter-spacing:-.025em; margin:0 0 20px; }
+.partner-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.partner-grid article { border:1px solid #ccd5d7; border-radius:12px; padding:clamp(20px,2.5vw,30px); background:white; }
+.partner-grid h3 { font-size:1.3rem; margin:0 0 8px; line-height:1.25; }
+.partner-grid p { color:#405463; line-height:1.55; margin:0; }
+.partner-page a:focus-visible { outline:2px solid #356b86; outline-offset:4px; }
+@media(max-width:760px) { .partner-grid { grid-template-columns:1fr; } .partner-email { display:block; margin:12px 0 0; } }
+
+/* No leftover words: one line when it fits, evenly split when it doesn't */
+.partner-intro > p:not(.partner-eyebrow) { max-width:none; text-wrap:balance; }
+.partner-grid p { text-wrap:pretty; }

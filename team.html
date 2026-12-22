@@ -8,18 +8,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?version=compact-spacing">
+    <link rel="stylesheet" href="css/leadership-navigation.css?version=boards4">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site-navigation.css?v=header1">
+<link rel="stylesheet" href="css/home-footer.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/brand-type.css?v=10">
+    <link rel="stylesheet" href="css/phone-header.css?v=3">
+    <link rel="stylesheet" href="css/phone-headings.css?v=2">
+    <link rel="stylesheet" href="css/phone-footer.css?v=2">
 </head>
 
 <body>
     <nav class="navbar scrolled">
         <a href="index.html" class="nav-logo">
-            <img src="assets/images/logo.png" alt="Weatherhead Fund Logo">
+            <img src="assets/images/brand/weatherhead-mark-dark.png" alt="The Weatherhead Fund">
         </a>
         <div class="nav-toggle" id="navToggle">
             <span></span>
@@ -27,21 +35,12 @@
             <span></span>
         </div>
         <ul class="nav-menu" id="navMenu">
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li class="dropdown">
-                <a href="team.html" class="nav-link active">Team</a>
-                <ul class="dropdown-content">
-                    <li><a href="executive-board.html">Executive Board</a></li>
-                    <li><a href="vertical-heads.html">Vertical Heads</a></li>
-                </ul>
-            </li>
-            <li><a href="alumni.html" class="nav-link">Alumni</a></li>
-            <li><a href="internship-success.html" class="nav-link">Internship Success</a></li>
-            <li><a href="publications.html" class="nav-link">Publications</a></li>
-            <li><a href="for-firms.html" class="nav-link">For Firms</a></li>
-            <li><a href="join.html" class="nav-link">Join / Apply</a></li>
-        </ul>
-    </nav>
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="executive-board.html" class="nav-link active">Leadership</a></li>
+<li><details class="nav-more"><summary>More</summary><ul class="nav-more-links"><li><a href="publications.html">Publications</a></li><li><a href="for-firms.html">For Firms</a></li></ul></details></li>
+<li><a href="join.html" class="nav-link nav-apply">Join the Fund</a></li>
+</ul>
+</nav>
 
     <div class="page-container">
     <section class="content-section team-page">
@@ -54,11 +53,203 @@
     <div class="team-section">
         <h2 class="team-section-title">Executive Board</h2>
 
+        <div class="team-grid lead-grid">
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/mark-takasaki.jpg" alt="Mark Takasaki">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/marktakasaki/" target="_blank" rel="noopener noreferrer">Mark Takasaki</a></h3>
+                <p class="team-role">President</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/ahmed-agag.jpg" alt="Ahmed Agag">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/ahmedagag/" target="_blank" rel="noopener noreferrer">Ahmed Agag</a></h3>
+                <p class="team-role">Chief Financial Officer</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/ian-huang.jpg" alt="Ian Huang">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/ianhuang-/" target="_blank" rel="noopener noreferrer">Ian Huang</a></h3>
+                <p class="team-role">Chief Investment Officer</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/zaid-rahman.jpg" alt="Zaid Rahman">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/zaid-rahman-81b37b336/" target="_blank" rel="noopener noreferrer">Zaid Rahman</a></h3>
+                <p class="team-role">Chief Strategy Officer</p>
+            </div>
+        </div>
+
+        <div class="team-grid board-grid">
+            <div class="team-card">
+                <div class="team-image"><img src="assets/images/headshots-even/taylor-angielski.jpg?v=2" alt="Taylor Angielski"></div>
+                <h3>Taylor Angielski</h3>
+                <p class="team-role">Chief Marketing Officer</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/josh-bates.jpg" alt="Josh Bates">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/josh-bates-/" target="_blank" rel="noopener noreferrer">Josh Bates</a></h3>
+                <p class="team-role">Head of Mentorship</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/liem-tesler.jpg" alt="Liem Tesler">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/liemtesler" target="_blank" rel="noopener noreferrer">Liem Tesler</a></h3>
+                <p class="team-role">Head of Recruitment</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/hammad-safi.jpg" alt="Hammad Safi">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/hammad-m-safi/" target="_blank" rel="noopener noreferrer">Hammad Safi</a></h3>
+                <p class="team-role">Portfolio Oversight</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= VERTICALS =================
+         One block per vertical. For two heads, add a second team-card inside vertical-heads. -->
+    <div class="team-section">
+        <h2 class="team-section-title">Verticals</h2>
+
+        <div class="vertical-grid">
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">Consumer</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image"><img src="assets/images/headshot-blank.svg" alt=""></div>
+                            <h4><a href="https://www.linkedin.com/in/lukemakuen/" target="_blank" rel="noopener noreferrer">Luke Makuen</a></h4>
+                            <p class="team-role">Vertical Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">Industrials</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/josh-bates.jpg" alt="Josh Bates">
+                            </div>
+                            <h4><a href="https://www.linkedin.com/in/josh-bates-/" target="_blank" rel="noopener noreferrer">Josh Bates</a></h4>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/liem-tesler.jpg" alt="Liem Tesler">
+                            </div>
+                            <h4><a href="https://www.linkedin.com/in/liemtesler" target="_blank" rel="noopener noreferrer">Liem Tesler</a></h4>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">Healthcare</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image"><img src="assets/images/headshot-blank.svg" alt=""></div>
+                            <h4><a href="https://www.linkedin.com/in/tuckergreer29/" target="_blank" rel="noopener noreferrer">Tucker Greer</a></h4>
+                            <p class="team-role">Vertical Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">FinTech</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image"><img src="assets/images/headshot-blank.svg" alt=""></div>
+                            <h4><a href="https://www.linkedin.com/in/tucker-dias" target="_blank" rel="noopener noreferrer">Tucker Dias</a></h4>
+                            <p class="team-role">Vertical Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">Financial Institutions &amp; REITs</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image"><img src="assets/images/headshot-blank.svg" alt=""></div>
+                            <h4>Samuel Byars</h4>
+                            <p class="team-role">Vertical Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vertical-block">
+                <h3 class="vertical-name">Technology, Media &amp; Telecommunications</h3>
+                <div class="vertical-body">
+                    <div class="vertical-heads">
+                        <div class="team-card">
+                            <div class="team-image"><img src="assets/images/headshot-blank.svg" alt=""></div>
+                            <h4><a href="https://www.linkedin.com/in/henryhasik/" target="_blank" rel="noopener noreferrer">Henry Hasik</a></h4>
+                            <p class="team-role">Vertical Head</p>
+                        </div>
+                    </div>
+                    <div class="vertical-associates">
+                        <h4 class="vertical-title">Associates</h4>
+                        <p class="names-to-come">Names to come</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- ================= PREVIOUS LEADERSHIP =================
+         Copy a previous-term-block for each term, newest first, and set data-term.
+         Tabs appear automatically once there are two or more terms. -->
+    <div class="team-section previous-leadership">
+        <h2 class="team-section-title">Previous Leadership</h2>
+
+        <div class="previous-term-block" data-term="2026">
+        <h3 class="previous-term">2026</h3>
+
+        <h4 class="previous-group">Executive Board</h4>
         <div class="team-grid exec-grid">
             <!-- President -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Jared.jpeg" alt="Jared Sandberg">
+                    <img src="assets/images/headshots-even/jared-sandberg.jpg" alt="Jared Sandberg">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/jared-sandberg/" target="_blank" rel="noopener noreferrer">Jared Sandberg</a></h3>
                 <p class="team-role">President</p>
@@ -66,26 +257,27 @@
 
             <!-- CIO -->
             <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/David%20Pineda.jpg" alt="David Pineda">
-                </div>
-                <h3><a href="https://www.linkedin.com/in/david-p-1044591b7/" target="_blank" rel="noopener noreferrer">David Pineda</a></h3>
-                <p class="team-role">Chief Investment Officer</p>
-            </div>
-
-            <!-- CFO -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Rahil.jpeg" alt="Rahil Gandhi">
+                    <img src="assets/images/headshots-even/rahil-gandhi.jpg" alt="Rahil Gandhi">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/rahiljgandhi/" target="_blank" rel="noopener noreferrer">Rahil Gandhi</a></h3>
                 <p class="team-role">Chief Financial Officer</p>
             </div>
 
+            <!-- CIO -->
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="assets/images/headshots-even/david-pineda.jpg" alt="David Pineda">
+                </div>
+                <h3><a href="https://www.linkedin.com/in/david-p-1044591b7/" target="_blank" rel="noopener noreferrer">David Pineda</a></h3>
+                <p class="team-role">Chief Investment Officer</p>
+            </div>
+
             <!-- CSO -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Mahathi.jpg" alt="Mahathi Penmetsa">
+                    <img src="assets/images/headshots-even/mahathi-penmetsa.jpg" alt="Mahathi Penmetsa">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/mahathi-penmetsa" target="_blank" rel="noopener noreferrer">Mahathi Penmetsa</a></h3>
                 <p class="team-role">Chief Strategy Officer</p>
@@ -94,7 +286,7 @@
             <!-- Recruitment -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Stephen.jpeg" alt="Trey Lambright">
+                    <img src="assets/images/headshots-even/trey-lambright.jpg" alt="Trey Lambright">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/stephen-lambright/" target="_blank" rel="noopener noreferrer">Trey Lambright</a></h3>
                 <p class="team-role">Head of Recruitment</p>
@@ -103,16 +295,16 @@
             <!-- Recruitment -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Takasaki.jpg" alt="Mark Takasaki">
+                    <img src="assets/images/headshots-even/mark-takasaki.jpg" alt="Mark Takasaki">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/marktakasaki/" target="_blank" rel="noopener noreferrer">Mark Takasaki</a></h3>
-                <p class="team-role">Head of Recruitment<br>TMT Vertical Head</p>
+                <p class="team-role">Head of Recruitment</p>
             </div>
 
             <!-- Mentorship -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Hrach.png" alt="Hrach Kocharyan">
+                    <img src="assets/images/headshots-even/hrach-kocharyan.jpg" alt="Hrach Kocharyan">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/hrachya-kocharyan/" target="_blank" rel="noopener noreferrer">Hrach Kocharyan</a></h3>
                 <p class="team-role">Head of Mentorship</p>
@@ -121,7 +313,7 @@
             <!-- Portfolio Oversight -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Aiden.jpeg" alt="Aiden Owens">
+                    <img src="assets/images/headshots-even/aiden-owens.jpg" alt="Aiden Owens">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/aiden-owens/" target="_blank" rel="noopener noreferrer">Aiden Owens</a></h3>
                 <p class="team-role">Portfolio Oversight</p>
@@ -130,7 +322,7 @@
             <!-- Portfolio Oversight -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Andrew%20Noah.jpg" alt="Andrew Noah">
+                    <img src="assets/images/headshots-even/andrew-noah.jpg" alt="Andrew Noah">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/andrewnoah/" target="_blank" rel="noopener noreferrer">Andrew Noah</a></h3>
                 <p class="team-role">Portfolio Oversight</p>
@@ -139,180 +331,190 @@
             <!-- Marketing -->
             <div class="team-card">
                 <div class="team-image">
-                    <img src="assets/images/Headshots/Colin.jpg" alt="Colin Peters">
+                    <img src="assets/images/headshots-even/colin-peters.jpg" alt="Colin Peters">
                 </div>
                 <h3><a href="https://www.linkedin.com/in/colinpeters000/" target="_blank" rel="noopener noreferrer">Colin Peters</a></h3>
-                <p class="team-role">Head of Marketing</p>
+                <p class="team-role">Chief Marketing Officer</p>
             </div>
         </div>
-    </div>
 
-    <!-- ================= SECTOR HEADS ================= -->
-    <div class="team-section">
-        <h2 class="team-section-title">Vertical Heads</h2>
-
-        <div class="team-grid sector-grid">
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Hammad.JPG" alt="Hammad Safi">
+        <h4 class="previous-group">Vertical Heads</h4>
+            <div class="head-groups">
+                <div class="head-group head-pair">
+                    <h5 class="vertical-title">Industrials</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/josh-bates.jpg" alt="Josh Bates">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/josh-bates-/" target="_blank" rel="noopener noreferrer">Josh Bates</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/liem-tesler.jpg" alt="Liem Tesler">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/liemtesler" target="_blank" rel="noopener noreferrer">Liem Tesler</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/hammad-m-safi/" target="_blank" rel="noopener noreferrer">Hammad Safi</a></h3>
-                <p class="team-role">Consumer Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Josh%20Bates.jpg" alt="Josh Bates">
+                <div class="head-group head-pair">
+                    <h5 class="vertical-title">Financial Institutions &amp; REITs</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/ian-huang.jpg" alt="Ian Huang">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/ianhuang-/" target="_blank" rel="noopener noreferrer">Ian Huang</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/ahmed-agag.jpg" alt="Ahmed Agag">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/ahmedagag/" target="_blank" rel="noopener noreferrer">Ahmed Agag</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/josh-bates-/" target="_blank" rel="noopener noreferrer">Josh Bates</a></h3>
-                <p class="team-role">Industrials Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Liem%20Tesler.JPG" alt="Liem Tesler">
+                <div class="head-group head-pair">
+                    <h5 class="vertical-title">Technology, Media &amp; Telecommunications</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/mark-takasaki.jpg" alt="Mark Takasaki">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/marktakasaki/" target="_blank" rel="noopener noreferrer">Mark Takasaki</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/zaid-rahman.jpg" alt="Zaid Rahman">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/zaid-rahman-81b37b336/" target="_blank" rel="noopener noreferrer">Zaid Rahman</a></h3>
+                            <p class="team-role">Co-Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/liemtesler" target="_blank" rel="noopener noreferrer">Liem Tesler</a></h3>
-                <p class="team-role">Industrials Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Jaan.JPG" alt="Jaan Desai">
+                <div class="head-group">
+                    <h5 class="vertical-title">FinTech</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/shilpi-bardhan.jpg" alt="Shilpi Bardhan">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/shilpibardhan/" target="_blank" rel="noopener noreferrer">Shilpi Bardhan</a></h3>
+                            <p class="team-role">Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/jaan-desai/" target="_blank" rel="noopener noreferrer">Jaan Desai</a></h3>
-                <p class="team-role">Healthcare Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Shilpi.png" alt="Shilpi Bardhan">
+                <div class="head-group">
+                    <h5 class="vertical-title">Healthcare</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/jaan-desai.jpg" alt="Jaan Desai">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/jaan-desai/" target="_blank" rel="noopener noreferrer">Jaan Desai</a></h3>
+                            <p class="team-role">Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/shilpibardhan/" target="_blank" rel="noopener noreferrer">Shilpi Bardhan</a></h3>
-                <p class="team-role">Financial Technology Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/IAN.JPG" alt="Ian Huang">
+                <div class="head-group">
+                    <h5 class="vertical-title">Consumer</h5>
+                    <div class="head-cards">
+                        <div class="team-card">
+                            <div class="team-image">
+                                <img src="assets/images/headshots-even/hammad-safi.jpg" alt="Hammad Safi">
+                            </div>
+                            <h3><a href="https://www.linkedin.com/in/hammad-m-safi/" target="_blank" rel="noopener noreferrer">Hammad Safi</a></h3>
+                            <p class="team-role">Head</p>
+                        </div>
+                    </div>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/ianhuang-/" target="_blank" rel="noopener noreferrer">Ian Huang</a></h3>
-                <p class="team-role">Financial Institutions & Real Estate Investment Trusts Vertical Head</p>
             </div>
 
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Ahmed.jpeg" alt="Ahmed Agag">
+            <h4 class="previous-group">Associates</h4>
+            <div class="associate-grid">
+                <div class="associate-column">
+                    <h5 class="vertical-title">Consumer</h5>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/paulo-f-aguiar/" target="_blank" rel="noopener noreferrer">Paulo Aguiar</a></li>
+                        <li><a href="https://www.linkedin.com/in/gavin-trosch/" target="_blank" rel="noopener noreferrer">Gavin Trosch</a></li>
+                        <li><a href="https://www.linkedin.com/in/christian-julian-tan-7ba0b52a4" target="_blank" rel="noopener noreferrer">Christian Tan</a></li>
+                        <li><a href="https://www.linkedin.com/in/lukemakuen/" target="_blank" rel="noopener noreferrer">Luke Makuen</a></li>
+                        <li><a href="https://www.linkedin.com/in/camhinkle/" target="_blank" rel="noopener noreferrer">Cameron Hinkle</a></li>
+                    </ul>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/ahmedagag/" target="_blank" rel="noopener noreferrer">Ahmed Agag</a></h3>
-                <p class="team-role">Financial Institutions & Real Estate Investment Trusts Vertical Head</p>
-            </div>
-
-            <div class="team-card">
-                <div class="team-image">
-                    <img src="assets/images/Headshots/Rahman.jpeg" alt="Zaid Rahman">
+                <div class="associate-column">
+                    <h5 class="vertical-title">Industrials</h5>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/oliver-giebelhaus-4218b5345/" target="_blank" rel="noopener noreferrer">Oliver Giebelhaus</a></li>
+                        <li>Colin Myslenski</li>
+                        <li><a href="https://www.linkedin.com/in/anestis34/" target="_blank" rel="noopener noreferrer">Anestis Hadjistamoulou</a></li>
+                        <li><a href="https://www.linkedin.com/in/finn-mcallister-b33a88376/" target="_blank" rel="noopener noreferrer">Finn McAllister</a></li>
+                        <li><a href="https://www.linkedin.com/in/ryder-raya-569704359/" target="_blank" rel="noopener noreferrer">Ryder Raya</a> (Analyst)</li>
+                    </ul>
                 </div>
-                <h3><a href="https://www.linkedin.com/in/zaid-rahman-81b37b336/" target="_blank" rel="noopener noreferrer">Zaid Rahman</a></h3>
-                <p class="team-role">Technology, Media & Telecommunications Vertical Head</p>
+                <div class="associate-column">
+                    <h5 class="vertical-title">Healthcare</h5>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/tuckergreer29/" target="_blank" rel="noopener noreferrer">Tucker Greer</a></li>
+                        <li><a href="https://www.linkedin.com/in/eoin-sullivan-92b3bb324/" target="_blank" rel="noopener noreferrer">Eoin Sullivan</a></li>
+                        <li><a href="https://www.linkedin.com/in/jadenkok/" target="_blank" rel="noopener noreferrer">Jaden Kok</a></li>
+                        <li><a href="https://www.linkedin.com/in/nicholashartman-/" target="_blank" rel="noopener noreferrer">Nick Hartman</a></li>
+                        <li><a href="https://www.linkedin.com/in/caylis-pasco/" target="_blank" rel="noopener noreferrer">Caylis Pasco</a> (Analyst)</li>
+                    </ul>
+                </div>
+                <div class="associate-column">
+                    <h5 class="vertical-title">FinTech</h5>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/luke-saylor-5b5687253" target="_blank" rel="noopener noreferrer">Luke Saylor</a></li>
+                        <li><a href="https://www.linkedin.com/in/rowan-matorin-82aaba304/" target="_blank" rel="noopener noreferrer">Rowan Matorin</a></li>
+                        <li><a href="https://www.linkedin.com/in/tucker-dias" target="_blank" rel="noopener noreferrer">Tucker Dias</a></li>
+                    </ul>
+                </div>
+                <div class="associate-column">
+                    <h5 class="vertical-title">Financial Institutions &amp; REITs</h5>
+                    <ul>
+                        <li>Samuel Byars</li>
+                        <li><a href="https://www.linkedin.com/in/john-haag-568581221/" target="_blank" rel="noopener noreferrer">John Haag</a></li>
+                        <li><a href="https://www.linkedin.com/in/ryan-ackerman-374816330/" target="_blank" rel="noopener noreferrer">Ryan Ackerman</a></li>
+                        <li><a href="https://www.linkedin.com/in/aadit-chadha-5a8235232/" target="_blank" rel="noopener noreferrer">Aadit Chadha</a></li>
+                        <li><a href="https://www.linkedin.com/in/nathanieledelshain/" target="_blank" rel="noopener noreferrer">Nathaniel Edelshain</a></li>
+                        <li>Andrew Lim</li>
+                    </ul>
+                </div>
+                <div class="associate-column">
+                    <h5 class="vertical-title">Technology, Media &amp; Telecommunications</h5>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/alexander-giordano/" target="_blank" rel="noopener noreferrer">Alex Giordano</a></li>
+                        <li><a href="https://www.linkedin.com/in/henryhasik/" target="_blank" rel="noopener noreferrer">Henry Hasik</a></li>
+                        <li><a href="https://www.linkedin.com/in/sofia-mikadze/" target="_blank" rel="noopener noreferrer">Sofia Mikadze</a></li>
+                        <li>Jack Watson</li>
+                        <li>Mihajlo Macura</li>
+                    </ul>
+                </div>
             </div>
-
-        </div>
-    </div>
-
-    <!-- ================= ASSOCIATES BY VERTICAL ================= -->
-    <div class="team-section">
-        <h2 class="team-section-title">Associates</h2>
-
-        <div class="associate-grid">
-
-            <!-- Consumer -->
-            <div class="associate-column">
-                <h3 class="vertical-title">Consumer Vertical</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/paulo-f-aguiar/" target="_blank" rel="noopener noreferrer">Paulo Aguiar</a></li>
-                    <li><a href="https://www.linkedin.com/in/gavin-trosch/" target="_blank" rel="noopener noreferrer">Gavin Trosch</a></li>
-                    <li><a href="https://www.linkedin.com/in/christian-julian-tan-7ba0b52a4" target="_blank" rel="noopener noreferrer">Christian Tan</a></li>
-                    <li><a href="https://www.linkedin.com/in/luke-makuen" target="_blank" rel="noopener noreferrer">Luke Makuen</a></li>
-                    <li><a href="https://www.linkedin.com/in/camhinkle/" target="_blank" rel="noopener noreferrer">Cameron Hinkle</a></li>
-                </ul>
-            </div>
-
-            <!-- Industrials -->
-            <div class="associate-column">
-                <h3 class="vertical-title">Industrials Vertical</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/oliver-giebelhaus-4218b5345/" target="_blank" rel="noopener noreferrer">Oliver Giebelhaus</a></li>
-                    <li>Colin Myslenski</li>
-                    <li><a href="https://www.linkedin.com/in/anestis34/" target="_blank" rel="noopener noreferrer">Anestis Hadjistamoulou</a></li>
-                    <li><a href="https://www.linkedin.com/in/finn-mcallister-b33a88376/" target="_blank" rel="noopener noreferrer">Finn McAllister</a></li>
-                    <li><a href="https://www.linkedin.com/in/ryder-raya-569704359/" target="_blank" rel="noopener noreferrer">Ryder Raya</a> (Analyst)</li>
-                </ul>
-            </div>
-
-            <!-- Healthcare -->
-            <div class="associate-column">
-                <h3 class="vertical-title">Healthcare Vertical</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/tuckergreer29/" target="_blank" rel="noopener noreferrer">Tucker Greer</a></li>
-                    <li><a href="https://www.linkedin.com/in/eoin-sullivan-92b3bb324/" target="_blank" rel="noopener noreferrer">Eoin Sullivan</a></li>
-                    <li><a href="https://www.linkedin.com/in/jadenkok/" target="_blank" rel="noopener noreferrer">Jaden Kok</a></li>
-                    <li><a href="https://www.linkedin.com/in/nicholashartman-/" target="_blank" rel="noopener noreferrer">Nick Hartman</a></li>
-                    <li><a href="https://www.linkedin.com/in/caylis-pasco/" target="_blank" rel="noopener noreferrer">Caylis Pasco</a> (Analyst)</li>
-                </ul>
-            </div>
-
-            <!-- TMT -->
-            <div class="associate-column">
-                <h3 class="vertical-title">TMT Vertical</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/alexander-giordano/" target="_blank" rel="noopener noreferrer">Alex Giordano</a></li>
-                    <li><a href="https://www.linkedin.com/in/henryhasik/" target="_blank" rel="noopener noreferrer">Henry Hasik</a></li>
-                    <li><a href="https://www.linkedin.com/in/sofia-mikadze/" target="_blank" rel="noopener noreferrer">Sofia Mikadze</a></li>
-                    <li>Jack Watson</li>
-                    <li>Mihajlo Macura</li>
-                </ul>
-            </div>
-
-            <!-- FI & REIT -->
-            <div class="associate-column">
-                <h3 class="vertical-title">Financial Institutions & REITs Vertical</h3>
-                <ul>
-                    <li>Samuel Byars</li>
-                    <li><a href="https://www.linkedin.com/in/john-haag-568581221/" target="_blank" rel="noopener noreferrer">John Haag</a></li>
-                    <li><a href="https://www.linkedin.com/in/ryan-ackerman-374816330/" target="_blank" rel="noopener noreferrer">Ryan Ackerman</a></li>
-                    <li><a href="https://www.linkedin.com/in/aadit-chadha-5a8235232/" target="_blank" rel="noopener noreferrer">Aadit Chadha</a></li>
-                    <li><a href="https://www.linkedin.com/in/nathanieledelshain/" target="_blank" rel="noopener noreferrer">Nathaniel Edelshain</a></li>
-                    <li>Andrew Lim</li>
-                </ul>
-            </div>
-
-            <!-- Financial Technology -->
-            <div class="associate-column">
-                <h3 class="vertical-title">Financial Technology Vertical</h3>
-                <ul>
-                    <li><a href="https://www.linkedin.com/in/luke-saylor-5b5687253" target="_blank" rel="noopener noreferrer">Luke Saylor</a></li>
-                    <li><a href="https://www.linkedin.com/in/rowan-matorin-82aaba304/" target="_blank" rel="noopener noreferrer">Rowan Matorin</a></li>
-                    <li><a href="https://www.linkedin.com/in/tucker-dias" target="_blank" rel="noopener noreferrer">Tucker Dias</a></li>
-                </ul>
-            </div>
-
         </div>
     </div>
 
 </section>
     </div>
 
-<div class="about-contact-section">
-    <h3>The Weatherhead Fund</h3>
-    <div class="about-contact-links">
-        <a href="mailto:weatherheadfund@case.edu">Email</a> | 
-        <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer">Instagram</a> | 
-        <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<div class="about-contact-section home-footer">
+        <div class="footer-identity"><strong>The Weatherhead Fund</strong><span>Weatherhead School of Management, Case Western Reserve University</span></div>
+        <div class="about-contact-links" aria-label="Contact and social links">
+            <a class="footer-social" href="mailto:weatherheadfund@case.edu"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Email the Fund</span></a>
+            <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="17.5" cy="6.8" r="1"/></svg><span>Instagram</span></a>
+            <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="LinkedIn"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><rect class="icon-fill" x="2" y="2" width="20" height="20" rx="3"/><path class="icon-white" d="M7 10v7M7 7v.1M11 17v-7m0 3c0-3 5-3 5 0v4"/></svg><span>LinkedIn</span></a>
+        </div>
     </div>
-</div>
 
-    <script src="js/main.js"></script>
+    <script src="js/profile-data.js?v=even6"></script>
+<script src="js/profile-links.js"></script>
+<script src="js/main.js"></script>
 </body>
 
 </html>

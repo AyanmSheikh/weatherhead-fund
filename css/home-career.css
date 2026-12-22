@@ -1,0 +1,40 @@
+/* Early Career Pathway on the homepage. */
+.home-career{max-width:1180px;margin:clamp(44px,6vw,88px) auto 0;scroll-margin-top:110px;padding-top:clamp(28px,4vw,56px);border-top:1px solid #cbd5d7}
+.home-career .career-intro{max-width:760px;margin-bottom:28px}
+.home-career .career-intro h2{font-size:clamp(2.2rem,4.5vw,4.2rem);margin-bottom:16px}
+.home-career .placement-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.home-career .placement-firm{background:#fff;border:1px solid #cbd5d7;border-radius:12px;overflow:hidden;min-width:0}
+.home-career .placement-firm summary{position:relative;display:flex;justify-content:center;align-items:center;min-height:96px;padding:10px 28px;cursor:pointer;list-style:none}
+.home-career .placement-firm summary::-webkit-details-marker{display:none}
+.home-career .placement-mark{display:flex;align-items:center;justify-content:center;width:100%;height:70px}
+.home-career .placement-mark img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.home-career .placement-mark img[src*="resilience"]{max-height:47px;max-width:82%}
+.home-career .placement-mark img[src*="kirtland"]{width:220px;max-width:90%;max-height:70px}
+.home-career .placement-mark img[src*="copper-run"]{max-height:65px}
+.home-career .placement-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.home-career .placement-toggle{position:absolute;right:12px;top:10px;color:#456a7a;font-size:1.2rem}
+.home-career .placement-firm[open]{grid-column:1/-1}
+.home-career .placement-firm[open] .placement-toggle{transform:rotate(45deg)}
+.home-career .placement-firm summary:focus-visible{outline:2px solid #356b86;outline-offset:-3px;border-radius:10px}
+.home-career .placement-members{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:12px;border-top:1px solid #d4dfe3;padding:18px}
+.home-career .placement-person{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;font-size:.9rem;color:#17354a}
+.home-career a.placement-person{margin:0;padding:5px;border:0;text-decoration:none}
+.home-career a.placement-person:hover strong{text-decoration:underline}
+.home-career .placement-person img,.home-career .placement-initials{width:70px;height:86px;object-fit:cover;object-position:center top;filter:grayscale(1);border-radius:10px}
+.home-career .placement-initials{display:grid;place-items:center;background:#e6ecef;color:#436275}
+.home-career .placement-note{margin-top:14px;font-size:.85rem;color:#536673}
+.career-progression{margin-top:clamp(32px,5vw,66px);padding:clamp(22px,3vw,40px);border-radius:14px;background:#082e4e;color:#fff}
+.career-progression h3,.career-connect h3{font-size:clamp(1.5rem,2.7vw,2.3rem);line-height:1.15;margin:0 0 14px}
+.home-journey .career-progression .home-eyebrow,.home-journey .career-progression p:not(.home-eyebrow){color:#d3e5ed}
+.career-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:14px}
+.career-steps>div{border-top:1px solid rgba(255,255,255,.3);padding-top:15px}
+.career-steps span{font-size:.8rem;color:#a9d5ec;font-weight:700}
+.career-steps h4{font-size:1.15rem;margin:7px 0}
+.home-journey .career-steps p{font-size:1rem}
+.career-connect{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}
+.career-connect h3{margin-bottom:5px}
+.career-connect a{flex-shrink:0}
+@media(max-width:760px){.home-career .placement-gallery,.career-steps{grid-template-columns:1fr 1fr}.career-connect{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.home-career .placement-gallery,.career-steps{grid-template-columns:1fr}.home-career .placement-members{grid-template-columns:repeat(3,minmax(0,1fr));padding:10px;gap:6px}}
+
+@media(min-width:761px){.home-career .placement-firm:last-child:not([open]){grid-column:2}}

@@ -7,96 +7,197 @@
     <meta name="description" content="The Weatherhead Fund at Case Western Reserve University.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css?version=compact-spacing">
+    <link rel="stylesheet" href="css/home-redesign.css?v=brand28">
+    <link rel="stylesheet" href="css/home-footer.css?v=3">
+    <link rel="stylesheet" href="css/leadership-navigation.css?version=compact-spacing">
+    <link rel="stylesheet" href="css/home-sticky-nav.css">
+    <link rel="stylesheet" href="css/home-tilt.css">
+    <link rel="stylesheet" href="css/home-reveal.css?v=community-years">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site-navigation.css?v=header1">
+    <link rel="stylesheet" href="css/home-career.css?v=2">
+    <link rel="stylesheet" href="css/home-firms.css?v=6">
+    <link rel="stylesheet" href="css/home-quotes.css?v=7">
+    <link rel="stylesheet" href="css/brand-type.css?v=10">
+    <link rel="stylesheet" href="css/phone-header.css?v=3">
+    <link rel="stylesheet" href="css/phone-logos.css?v=2">
+    <link rel="stylesheet" href="css/phone-headings.css?v=2">
+    <link rel="stylesheet" href="css/phone-sections.css?v=2">
+    <link rel="stylesheet" href="css/phone-cards.css?v=2">
+    <link rel="stylesheet" href="css/phone-quotes.css?v=2">
+    <link rel="stylesheet" href="css/phone-footer.css?v=2">
 </head>
 <body>
     <div class="landing-page">
         <!-- Navigation -->
         <nav class="navbar">
             <a href="index.html" class="nav-logo">
-                <img src="assets/images/logo.png" alt="Weatherhead Fund Logo">
+                <img src="assets/images/brand/weatherhead-mark-dark.png" alt="The Weatherhead Fund">
             </a>
             
-            <div class="nav-toggle" id="navToggle">
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
             
             <ul class="nav-menu" id="navMenu">
-                <li><a href="about.html" class="nav-link">About</a></li>
-            <li class="dropdown">
-                <a href="team.html" class="nav-link">Team</a>
-                <ul class="dropdown-content">
-                    <li><a href="team.html">Executive Board</a></li>
-                    <li><a href="vertical-heads.html">Vertical Heads</a></li>
-                </ul>
-            </li>
-            <li><a href="alumni.html" class="nav-link">Alumni</a></li>
-            <li><a href="internship-success.html" class="nav-link">Internship Success</a></li>
-            <li><a href="publications.html" class="nav-link">Publications</a></li>
-            <li><a href="for-firms.html" class="nav-link">For Firms</a></li>
-            <li><a href="join.html" class="nav-link">Join / Apply</a></li>
-            </ul>
-        </nav>
+<li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+<li><a href="executive-board.html" class="nav-link">Leadership</a></li>
+<li><details class="nav-more"><summary>More</summary><ul class="nav-more-links"><li><a href="publications.html">Publications</a></li><li><a href="for-firms.html">For Firms</a></li></ul></details></li>
+<li><a href="join.html" class="nav-link nav-apply">Join the Fund</a></li>
+</ul>
+</nav>
 
-        <section class="landing-hero fullpage-section">
-            <div class="landing-api-wrapper">
-                <img src="assets/images/wmremove-transformed.jpeg" alt="Background" class="landing-api-img">
-            </div>
+        <section class="landing-hero fullpage-section home-hero">
+            <img class="home-hero-photo" src="assets/images/weatherhead-fund-about-web.jpg" alt="Weatherhead Fund students together outside Weatherhead School of Management">
+            <div class="home-hero-shade"></div>
+            <div class="home-hero-content">
+                <h1 class="landing-title">The <span class="title-w">W</span>eatherhead Fund</h1>
+<script>
+/* Bodoni Moda (the stand-in when Bodoni MT is missing) leaves a gap after its W; close it only there */
+(() => { const c = document.createElement('canvas').getContext('2d'); const w = f => { c.font = '700 100px ' + f; return c.measureText('Weatherhead').width; };
+  if (w('"Bodoni MT", monospace') === w('monospace')) document.documentElement.classList.add('no-bodonimt'); })();
+</script>
 
-            <div class="landing-content" style="z-index: 2;">
-                <h1 class="landing-title">The Weatherhead Fund</h1>
+                <p class="home-hero-deck">The premier undergraduate finance organization at the Weatherhead School of Management at Case Western Reserve University.</p>
+                <div class="home-hero-actions"><a class="home-button" href="join.html">Join the Fund</a></div>
             </div>
         </section>
 
-        <main class="audience-showcase">
-            <section class="showcase-block showcase-right">
-                <div class="showcase-media">
-                    <img src="assets/images/pbl-night-feat.jpeg" alt="Students section image">
-                </div>
-                <div class="showcase-copy">
-                    <h2>Students</h2>
-                    <p>Looking to join? Click here to sign up!</p>
-                    <p>For more information about the mentorship process, <a href="join.html">click here</a>!</p>
-                </div>
-            </section>
+        <section class="landing-placements" aria-labelledby="landing-placements-title">
+            <div class="landing-placements-heading">
+                <h2 id="landing-placements-title">Alumni at Leading Firms</h2>
+                <p>Our graduates go on to launch careers at some of the most respected names in finance.</p>
+            </div>
+            <div class="landing-placements-logos" aria-label="Firms employing Weatherhead Fund alumni">
+                <div class="landing-placement-tile"><img src="assets/images/placements/Evercore.png" alt="Evercore"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Centerview_Partners.png" alt="Centerview Partners"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Morgan_Stanley.png" alt="Morgan Stanley"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Bank_of_America.png" alt="Bank of America"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Perella_Partners.png" alt="Perella Weinberg Partners"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Moelis.svg" alt="Moelis"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Guggenheim_Partners.png" alt="Guggenheim Partners"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Houlihan_Lokey_Wide.svg" alt="Houlihan Lokey"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Raymond_James.svg" alt="Raymond James"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/William_Blair.svg" alt="William Blair"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Baird_Wordmark.png" alt="Baird"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Piper_Sandler_Tight.png" alt="Piper Sandler"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Citi.svg" alt="Citi"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Deutsche_Bank.svg" alt="Deutsche Bank"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/KeyBanc_Capital_Markets_Logo.png" alt="KeyBanc Capital Markets"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Nomura.png" alt="Nomura"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Stifel.svg" alt="Stifel"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Shea_and_Company.png" alt="Shea &amp; Company"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/UBS_Tight.png" alt="UBS"></div>
+                <div class="landing-placement-tile"><img src="assets/images/placements/Citizens.svg" alt="Citizens"></div>
+            </div>
+        </section>
 
-            <section class="showcase-block showcase-left">
-                <div class="showcase-media">
-                    <img src="assets/images/Cleveland-Aerial-with-river_0.jpeg" alt="Cleveland aerial view for alumni">
-                </div>
-                <div class="showcase-copy">
-                    <h2>Alumni</h2>
-                    <p>Interested in connecting with current and former members?</p>
-                    <p><a href="https://www.linkedin.com/company/theweatherheadfund/posts/?feedView=all" target="_blank" rel="noopener noreferrer">Join our LinkedIn Group</a></p>
+        <main class="home-journey" id="about">
+            <section class="journey-intro">
+                <h2>A Student-Run Investment Fund</h2>
+                <p>We train students, manage $1.6 million in assets, and mentor members into top finance careers.</p>
+            </section>
+            <section class="journey-steps" aria-label="What members do">
+                <article class="journey-step"><div><h3>Training</h3><p>Eight weeks of accounting, valuation, and modeling.</p></div></article>
+                <article class="journey-step"><div><h3>Investing</h3><p>Study companies and pitch investments with a sector team.</p></div></article>
+                <article class="journey-step"><div><h3>Mentorship</h3><p>Direct mentorship to help you place in investment banking and private equity.</p></div></article>
+            </section>
+            <section class="home-career" id="early-career-pathway" aria-labelledby="home-career-title">
+    <div class="career-intro">
+        
+        <h2 id="home-career-title">Early Internships in Cleveland</h2>
+        <p>Our underclassmen consistently land investment banking and private equity roles.</p>
+    </div>
+    <div class="firm-cards">
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-0" aria-label="IT ExchangeNet: 9 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/it-exchangenet.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/cooper-lyons.jpg" alt=""><img src="assets/images/headshots-round/aiden-owens.jpg" alt=""><img src="assets/images/headshots-round/john-drumm.jpg" alt=""><img src="assets/images/headshots-round/colin-peters.jpg" alt=""><span class="more">+5</span></span><span class="firm-count" aria-hidden="true">9 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-1" aria-label="CW Industrial Partners: 10 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/cw-industrial.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/cooper-lyons.jpg" alt=""><img src="assets/images/headshots-round/ben-duncan.jpg" alt=""><img src="assets/images/headshots-round/graham-tabor.jpg" alt=""><img src="assets/images/headshots-round/david-pineda.jpg" alt=""><span class="more">+6</span></span><span class="firm-count" aria-hidden="true">10 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-2" aria-label="The Riverside Company: 9 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/riverside-official.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/youssef-massoud.jpg" alt=""><img src="assets/images/headshots-round/jake-seed.jpg" alt=""><img src="assets/images/headshots-round/lucrezia-brandizzi.jpg" alt=""><img src="assets/images/headshots-round/yannick-agnero.jpg" alt=""><span class="more">+5</span></span><span class="firm-count" aria-hidden="true">9 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-6" aria-label="Incline Equity Partners: 6 members"><span class="placement-mark"><img src="assets/images/placements/Incline_Equity_Partners.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/cooper-lyons.jpg" alt=""><img src="assets/images/headshots-round/youssef-massoud.jpg" alt=""><img src="assets/images/headshots-round/yannick-agnero.jpg" alt=""><img src="assets/images/headshots-round/lucrezia-brandizzi.jpg" alt=""><span class="more">+2</span></span><span class="firm-count" aria-hidden="true">6 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-7" aria-label="Copper Run: 4 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/copper-run-official.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/anshul-magal.jpg?v=2" alt=""><img src="assets/images/headshots-round/rahil-gandhi.jpg" alt=""><img src="assets/images/headshots-round/kartik-sullivan.jpg" alt=""><img src="assets/images/headshots-round/christian-tan.jpg?v=2" alt=""></span><span class="firm-count" aria-hidden="true">4 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-5" aria-label="Edgewater Capital Partners: 2 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/edgewater.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/anthony-crnjac.jpg?v=2" alt=""><img src="assets/images/headshots-round/jared-sandberg.jpg" alt=""></span><span class="firm-count" aria-hidden="true">2 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-3" aria-label="Resilience Capital Partners: 2 members"><span class="placement-mark"><img src="assets/images/placements/cleveland/resilience.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/mark-takasaki.jpg" alt=""><span>MM</span></span><span class="firm-count" aria-hidden="true">2 members</span></button>
+        <button type="button" class="firm-card" aria-haspopup="dialog" data-firm="firm-4" aria-label="Kirtland Capital Partners: 1 member"><span class="placement-mark"><img src="assets/images/placements/cleveland/kirtland-sharp.png" alt=""></span><span class="firm-faces" aria-hidden="true"><img src="assets/images/headshots-round/ahmed-agag.jpg" alt=""></span><span class="firm-count" aria-hidden="true">1 member</span></button>
+    </div>
+    <dialog class="firm-dialog" id="firm-0" aria-label="IT ExchangeNet"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/it-exchangenet.png" alt="IT ExchangeNet"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=cooper-lyons"><img src="assets/images/headshots-even/cooper-lyons.jpg?v=2" alt="" loading="lazy"><span><strong>Cooper Lyons</strong></span></a><a class="placement-person" href="profile.html?person=aiden-owens"><img src="assets/images/headshots-even/aiden-owens.jpg" alt="" loading="lazy"><span><strong>Aiden Owens</strong></span></a><a class="placement-person" href="profile.html?person=john-drumm"><img src="assets/images/headshots-even/john-drumm.jpg?v=2" alt="" loading="lazy"><span><strong>John Drumm</strong></span></a><a class="placement-person" href="profile.html?person=colin-peters"><img src="assets/images/headshots-even/colin-peters.jpg" alt="" loading="lazy"><span><strong>Colin Peters</strong></span></a><a class="placement-person" href="profile.html?person=mark-takasaki"><img src="assets/images/headshots-even/mark-takasaki.jpg" alt="" loading="lazy"><span><strong>Mark Takasaki</strong></span></a><a class="placement-person" href="profile.html?person=ian-huang"><img src="assets/images/headshots-even/ian-huang.jpg" alt="" loading="lazy"><span><strong>Ian Huang</strong></span></a><a class="placement-person" href="profile.html?person=shilpi-bardhan"><img src="assets/images/headshots-even/shilpi-bardhan.jpg" alt="" loading="lazy"><span><strong>Shilpi Bardhan</strong></span></a><a class="placement-person" href="profile.html?person=henry-hasik"><img src="assets/images/headshots-even/henry-hasik.jpg" alt="" loading="lazy"><span><strong>Henry Hasik</strong></span></a><a class="placement-person" href="profile.html?person=luke-makuen"><img src="assets/images/headshots-even/luke-makuen.jpg" alt="" loading="lazy"><span><strong>Luke Makuen</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-1" aria-label="CW Industrial Partners"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/cw-industrial.png" alt="CW Industrial Partners"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=cooper-lyons"><img src="assets/images/headshots-even/cooper-lyons.jpg?v=2" alt="" loading="lazy"><span><strong>Cooper Lyons</strong></span></a><a class="placement-person" href="profile.html?person=ben-duncan"><img src="assets/images/headshots-even/ben-duncan.jpg" alt="" loading="lazy"><span><strong>Ben Duncan</strong></span></a><a class="placement-person" href="profile.html?person=graham-tabor"><img src="assets/images/headshots-even/graham-tabor.jpg" alt="" loading="lazy"><span><strong>Graham Tabor</strong></span></a><a class="placement-person" href="profile.html?person=david-pineda"><img src="assets/images/headshots-even/david-pineda.jpg" alt="" loading="lazy"><span><strong>David Pineda</strong></span></a><a class="placement-person" href="profile.html?person=aiden-owens"><img src="assets/images/headshots-even/aiden-owens.jpg" alt="" loading="lazy"><span><strong>Aiden Owens</strong></span></a><a class="placement-person" href="profile.html?person=zaid-rahman"><img src="assets/images/headshots-even/zaid-rahman.jpg" alt="" loading="lazy"><span><strong>Zaid Rahman</strong></span></a><a class="placement-person" href="profile.html?person=josh-bates"><img src="assets/images/headshots-even/josh-bates.jpg" alt="" loading="lazy"><span><strong>Josh Bates</strong></span></a><a class="placement-person" href="profile.html?person=eoin-sullivan"><img src="assets/images/headshots-even/eoin-sullivan.jpg" alt="" loading="lazy"><span><strong>Eoin Sullivan</strong></span></a><a class="placement-person" href="profile.html?person=ryan-ackerman"><img src="assets/images/headshots-even/ryan-ackerman.jpg" alt="" loading="lazy"><span><strong>Ryan Ackerman</strong></span></a><a class="placement-person" href="profile.html?person=hyers-holland"><img src="assets/images/headshots-even/hyers-holland.jpg" alt="" loading="lazy"><span><strong>Hyers Holland</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-2" aria-label="The Riverside Company"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/riverside-official.png" alt="The Riverside Company"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=youssef-massoud"><img src="assets/images/headshots-even/youssef-massoud.jpg?v=2" alt="" loading="lazy"><span><strong>Youssef Massoud</strong></span></a><a class="placement-person" href="profile.html?person=jake-seed"><img src="assets/images/headshots-even/jake-seed.jpg?v=2" alt="" loading="lazy"><span><strong>Jake Seed</strong></span></a><a class="placement-person" href="profile.html?person=lucrezia-brandizzi"><img src="assets/images/headshots-even/lucrezia-brandizzi.jpg" alt="" loading="lazy"><span><strong>Lucrezia Brandizzi</strong></span></a><a class="placement-person" href="profile.html?person=yannick-agnero"><img src="assets/images/headshots-even/yannick-agnero.jpg" alt="" loading="lazy"><span><strong>Yannick Agnero</strong></span></a><a class="placement-person" href="profile.html?person=jared-sandberg"><img src="assets/images/headshots-even/jared-sandberg.jpg" alt="" loading="lazy"><span><strong>Jared Sandberg</strong></span></a><a class="placement-person" href="profile.html?person=cormac-apostolidis"><img src="assets/images/headshots-even/cormac-apostolidis.jpg" alt="" loading="lazy"><span><strong>Cormac Apostolides</strong></span></a><a class="placement-person" href="profile.html?person=andrew-noah"><img src="assets/images/headshots-even/andrew-noah.jpg" alt="" loading="lazy"><span><strong>Andrew Noah</strong></span></a><a class="placement-person" href="profile.html?person=tucker-dias"><img src="assets/images/headshots-even/tucker-dias.jpg" alt="" loading="lazy"><span><strong>Tucker Dias</strong></span></a><a class="placement-person" href="profile.html?person=tucker-greer"><img src="assets/images/headshots-even/tucker-greer.jpg" alt="" loading="lazy"><span><strong>Tucker Greer</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-3" aria-label="Resilience Capital Partners"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/resilience.png" alt="Resilience Capital Partners"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=mark-takasaki"><img src="assets/images/headshots-even/mark-takasaki.jpg" alt="" loading="lazy"><span><strong>Mark Takasaki</strong></span></a><a class="placement-person" href="profile.html?person=michael-mcnally"><span class="placement-initials" aria-hidden="true">MM</span><span><strong>Michael McNally</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-4" aria-label="Kirtland Capital Partners"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/kirtland-sharp.png" alt="Kirtland Capital Partners"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=ahmed-agag"><img src="assets/images/headshots-even/ahmed-agag.jpg" alt="" loading="lazy"><span><strong>Ahmed Agag</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-5" aria-label="Edgewater Capital Partners"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/edgewater.png" alt="Edgewater Capital Partners"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=anthony-crnjac"><img src="assets/images/headshots-even/anthony-crnjac.jpg" alt="" loading="lazy"><span><strong>Anthony Crnjac</strong></span></a><a class="placement-person" href="profile.html?person=jared-sandberg"><img src="assets/images/headshots-even/jared-sandberg.jpg" alt="" loading="lazy"><span><strong>Jared Sandberg</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-6" aria-label="Incline Equity Partners"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/Incline_Equity_Partners.png" alt="Incline Equity Partners"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=cooper-lyons"><img src="assets/images/headshots-even/cooper-lyons.jpg?v=2" alt="" loading="lazy"><span><strong>Cooper Lyons</strong></span></a><a class="placement-person" href="profile.html?person=youssef-massoud"><img src="assets/images/headshots-even/youssef-massoud.jpg?v=2" alt="" loading="lazy"><span><strong>Youssef Massoud</strong></span></a><a class="placement-person" href="profile.html?person=yannick-agnero"><img src="assets/images/headshots-even/yannick-agnero.jpg" alt="" loading="lazy"><span><strong>Yannick Agnero</strong></span></a><a class="placement-person" href="profile.html?person=lucrezia-brandizzi"><img src="assets/images/headshots-even/lucrezia-brandizzi.jpg" alt="" loading="lazy"><span><strong>Lucrezia Brandizzi</strong></span></a><a class="placement-person" href="profile.html?person=cormac-apostolidis"><img src="assets/images/headshots-even/cormac-apostolidis.jpg" alt="" loading="lazy"><span><strong>Cormac Apostolides</strong></span></a><a class="placement-person" href="profile.html?person=tucker-dias"><img src="assets/images/headshots-even/tucker-dias.jpg" alt="" loading="lazy"><span><strong>Tucker Dias</strong></span></a></div></dialog>
+    <dialog class="firm-dialog" id="firm-7" aria-label="Copper Run"><button type="button" class="firm-close" aria-label="Close">&times;</button><span class="placement-mark"><img src="assets/images/placements/cleveland/copper-run-official.png" alt="Copper Run"></span><div class="placement-members"><a class="placement-person" href="profile.html?person=anshul-magal"><img src="assets/images/headshots-even/anshul-magal.jpg" alt="" loading="lazy"><span><strong>Anshul Magal</strong></span></a><a class="placement-person" href="profile.html?person=rahil-gandhi"><img src="assets/images/headshots-even/rahil-gandhi.jpg" alt="" loading="lazy"><span><strong>Rahil Gandhi</strong></span></a><a class="placement-person" href="profile.html?person=kartik-sullivan"><img src="assets/images/headshots-even/kartik-sullivan.jpg" alt="" loading="lazy"><span><strong>Kartik Sullivan</strong></span></a><a class="placement-person" href="profile.html?person=christian-tan"><img src="assets/images/headshots-even/christian-tan.jpg" alt="" loading="lazy"><span><strong>Christian Tan</strong></span></a></div></dialog>
+</section>
+            <section class="journey-community">
+                <h2>Industry Leaders on Campus</h2>
+                <p class="community-intro">Members sit down with top finance professionals to talk deals, careers, and recruiting.</p>
+                <div class="community-grid">
+                    <article class="community-event">
+                        <div class="community-image-wrap"><img class="community-photo" src="assets/images/community/fund-classroom-close.jpg" alt="Students attending a KeyBanc Capital Markets presentation" loading="eager"></div>
+                        <div class="community-card-content">
+                            
+                            <h3>KeyBanc Capital Markets</h3>
+                            <p>Cleveland-based investment bank advising middle-market companies nationwide.</p>
+                            <div class="community-participants" id="keybanc-participants">
+                                <div class="community-participant"><img src="assets/images/community/dee-gose.png" alt="" loading="lazy"><span>Dee Gose<small>MFin ’21</small></span></div>
+                                <div class="community-participant"><img src="assets/images/community/luke-kishna.png" alt="" loading="lazy"><span>Luke Kishna<small>Class of 2025</small></span></div>
+                                <div class="community-participant"><img src="assets/images/community/brett-mather-middle.jpg" alt="" loading="lazy"><span>Brett Mather<small>MFin ’24</small></span></div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="community-event">
+                        <div class="community-image-wrap"><img class="community-photo" src="assets/images/community/campus-speaker.jpg" alt="Tim Mueller speaking with a student on campus" loading="eager"></div>
+                        <div class="community-card-content">
+                            
+                            <h3>IT ExchangeNet</h3>
+                            <p>Technology M&amp;A advisor ranked #1 in the lower middle market by Axial in 2025.</p>
+                            <div class="community-participants">
+                                <div class="community-participant"><img src="assets/images/community/tim-mueller-centered.jpg" alt="" loading="lazy"><span>Tim Mueller<small>Co-Founder and Managing Partner</small></span></div>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </section>
-
-            <section class="showcase-block showcase-right">
-                <div class="showcase-media">
-                    <img src="assets/images/IMG_1327_VSCO.jpg" alt="Professionals section image">
-                </div>
-                <div class="showcase-copy">
-                    <h2>Professionals</h2>
-                    <p>Would you like to speak to the group?</p>
-                    <p><a href="publications.html">Look at our publications</a></p>
-                    <p><a href="professional-outreach.html">Reach out to the Fund</a></p>
-                </div>
-            </section>
+<section class="home-internship-success"><h2>What Members Say</h2><p>Hear how the Fund has shaped the careers of current students and recent alumni.</p><div class="quote-rotator" role="group" aria-roledescription="carousel" aria-label="What members say">
+    <div class="quote-slides">
+        <figure class="quote-slide is-active">
+            <div class="quote-text">
+                <blockquote>"I’ve received technical experience working on pitches and older students were more than willing to help me navigate the same recruitment process they had successfully gone through."</blockquote>
+                <figcaption><strong>Jaan Desai</strong><span>Incoming Investment Banking Summer Analyst at Houlihan Lokey</span></figcaption>
+            </div>
+            <img src="assets/images/headshots-even/jaan-desai-quote.jpg" alt="Jaan Desai">
+        </figure>
+        <figure class="quote-slide">
+            <div class="quote-text">
+                <blockquote>"Since freshman year, the Fund has guided my recruitment and professional growth. I gained pitch and PowerPoint experience that carried directly into my internship, while mentors offered mock interviews, technical guidance, and constant encouragement..."</blockquote>
+                <figcaption><strong>Shilpi Bardhan</strong><span>Incoming Investment Banking Summer Analyst at Baird</span></figcaption>
+            </div>
+            <img src="assets/images/headshots-even/shilpi-bardhan-quote.jpg" alt="Shilpi Bardhan">
+        </figure>
+        <figure class="quote-slide">
+            <div class="quote-text">
+                <blockquote>"Being part of the Fund gave me a strong foundation in how to think with data. It taught me to dig into complex information, spot what matters, and back my decisions with evidence..."</blockquote>
+                <figcaption><strong>Paulo Aguiar</strong><span>Summer Data Analyst</span></figcaption>
+            </div>
+            <img src="assets/images/headshots-even/paulo-aguiar-quote.jpg" alt="Paulo Aguiar">
+        </figure>
+    </div>
+    <div class="quote-dots"><button type="button" aria-label="Show Jaan Desai’s quote" aria-current="true"></button><button type="button" aria-label="Show Shilpi Bardhan’s quote"></button><button type="button" aria-label="Show Paulo Aguiar’s quote"></button></div>
+</div></section>
         </main>
 
-        <div class="about-contact-section">
-            <h3>The Weatherhead Fund</h3>
-            <div class="about-contact-links">
-                <a href="mailto:weatherheadfund@case.edu">Email</a> |
-                <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer">Instagram</a> |
-                <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
+        <div class="about-contact-section home-footer">
+        <div class="footer-identity"><strong>The Weatherhead Fund</strong><span>Weatherhead School of Management, Case Western Reserve University</span></div>
+        <div class="about-contact-links" aria-label="Contact and social links">
+            <a class="footer-social" href="mailto:weatherheadfund@case.edu"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Email the Fund</span></a>
+            <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="17.5" cy="6.8" r="1"/></svg><span>Instagram</span></a>
+            <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="LinkedIn"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><rect class="icon-fill" x="2" y="2" width="20" height="20" rx="3"/><path class="icon-white" d="M7 10v7M7 7v.1M11 17v-7m0 3c0-3 5-3 5 0v4"/></svg><span>LinkedIn</span></a>
         </div>
     </div>
 
@@ -109,24 +210,10 @@
             navMenu.classList.toggle('active');
         });
         
-        // Hide logo when scrolling down, show only when at top
-        (function() {
-            const logo = document.querySelector('.nav-logo');
-            if (!logo) return;
-            window.addEventListener('scroll', () => {
-                const currentY = window.pageYOffset || document.documentElement.scrollTop;
-                if (currentY <= 40) {
-                    logo.classList.remove('hidden-on-scroll');
-                } else {
-                    logo.classList.add('hidden-on-scroll');
-                }
-            }, { passive: true });
-        })();
-
         // Reveal audience cards on first scroll into view
         (function() {
             const initShowcaseReveal = () => {
-                const cards = document.querySelectorAll('.showcase-block');
+                const cards = document.querySelectorAll('.journey-step, .journey-path');
                 if (!cards.length) return;
 
                 // Fallback: reveal immediately when IntersectionObserver is unavailable.
@@ -135,6 +222,7 @@
                     return;
                 }
 
+                document.documentElement.classList.add('journey-motion');
                 const observer = new IntersectionObserver((entries, io) => {
                     entries.forEach((entry) => {
                         if (!entry.isIntersecting) return;
@@ -158,5 +246,10 @@
         })();
     </script>
     
+    <script src="js/home-firms.js?v=4" defer></script>
+    <script src="js/home-quotes.js?v=3" defer></script>
+    <script src="js/home-sticky-nav.js" defer></script>
+    <script src="js/home-tilt.js" defer></script>
+    <script src="js/home-reveal.js?v=community-years" defer></script>
 </body>
 </html>

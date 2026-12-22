@@ -1,0 +1,19 @@
+.publications-page{max-width:1160px;margin:0 auto}
+.publications-intro{margin-bottom:36px}
+.publication-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:#356b86;margin:0 0 10px}
+.publications-intro h1{font-family:var(--font-sans);font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.05;letter-spacing:-.04em;margin:0 0 12px}
+.publications-intro .publications-subtitle{color:#405463;margin:0;font-size:1.15rem}
+.publication-term{border-top:1px solid #d3dce1;padding:24px 0 36px}
+.publication-term h2{font-family:var(--font-sans);font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.025em;margin:0 0 16px}
+.publication-empty{background:#f4f6f7;border:1px solid #dce3e7;border-radius:10px;padding:18px 20px;color:#536673}
+.publication-term .pitch-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:18px}
+.publication-term .pitch-card{display:flex;flex-direction:column;border-radius:12px}
+.publication-term .pitch-preview{height:auto;aspect-ratio:16/9;background:#eef2f4}
+.publication-term .pitch-preview img{object-fit:contain}
+.publication-term .pitch-info{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:20px;gap:8px}
+.publication-term .pitch-sector,.publication-term .pitch-title{margin:0}
+.publication-term .pitch-link{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:none}
+.publication-term .pitch-link:focus-visible{outline:2px solid #356b86;outline-offset:4px}
+@media(max-width:850px){.publication-term .pitch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.publication-term .pitch-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.publication-term .pitch-card,.publication-term .pitch-preview img{transition:none}}

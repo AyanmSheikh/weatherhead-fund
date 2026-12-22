@@ -1,0 +1,15 @@
+/* Footer: the Fund on the left, contact on the right, on the same edges as the page */
+.home-footer { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: 0; padding: 34px max(24px, 6%, calc((100% - 1180px) / 2)); background: #082e4e; color: #fff; text-align: left; }
+.home-footer .footer-identity strong { display: block; font-size: 1.3rem; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; color: #fff; }
+.home-footer .footer-identity span { display: block; margin-top: 4px; font-size: .9rem; line-height: 1.45; color: #c5dcea; text-wrap: balance; }
+.home-footer .about-contact-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px; margin: 0; padding: 0; font-size: .95rem; }
+.home-footer .about-contact-links a { color: #fff; }
+.home-footer .about-contact-links a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.home-footer .about-contact-links .footer-social { justify-content: center; width: 42px; height: 42px; border: 1px solid rgba(255, 255, 255, .4); border-radius: 8px; transition: background .2s ease; }
+.home-footer .about-contact-links .footer-social:hover { background: rgba(255, 255, 255, .14); }
+.home-footer .footer-social span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.home-footer .linkedin-icon .icon-white { stroke: #082e4e; }
+@media (max-width: 760px) {
+  .home-footer { flex-direction: column; align-items: flex-start; padding-top: 30px; padding-bottom: 30px; }
+  .home-footer .about-contact-links { justify-content: flex-start; }
+}

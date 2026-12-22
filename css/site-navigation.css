@@ -1,0 +1,31 @@
+/* Shared navigation */
+.nav-menu .nav-more { position: relative; }
+.nav-more > summary { list-style: none; cursor: pointer; font-size: .9rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: var(--color-primary); }
+.nav-more > summary::-webkit-details-marker { display: none; }
+.nav-more > summary::after { content: ' ▾'; }
+.nav-more-links { position: absolute; top: 100%; right: 0; min-width: 160px; padding: 8px; margin: 8px 0 0; list-style: none; background: #fff; border: 1px solid #d4dce1; border-radius: 8px; box-shadow: 0 8px 24px #082e4e22; }
+.nav-more-links a { display: block; padding: 10px; color: var(--color-primary); text-decoration: none; white-space: nowrap; }
+.nav-more-links a:hover, .nav-more-links a:focus-visible { background: #eaf1f5; }
+.nav-menu .nav-apply { display: inline-block; padding: 11px 18px; border-radius: 5px; background: #145779; color: #fff !important; text-decoration: none; }
+.nav-menu .nav-apply:hover, .nav-menu .nav-apply:focus-visible { background: #082e4e; color: #fff; }
+.nav-menu .nav-apply::after { display: none; }
+.nav-more summary:focus-visible, .nav-apply:focus-visible { outline: 2px solid #356b86; outline-offset: 4px; }
+@media(max-width: 768px) {
+  .nav-more-links { position: static; box-shadow: none; margin: 4px 0 0; text-align: center; }
+  .nav-menu .nav-more { text-align: center; }
+}
+
+.nav-more.is-current > summary { text-decoration: underline; text-underline-offset: 5px; }
+@media(min-width: 769px) { .nav-menu { align-items: center; } }
+@media (min-width: 769px) and (max-width: 1100px) {
+  .navbar { padding-left: 16px; padding-right: 16px; }
+  .nav-menu { gap: 12px; }
+  .nav-menu .nav-link, .nav-more > summary { font-size: .72rem; letter-spacing: .5px; }
+  .nav-menu .nav-apply { padding: 10px 12px; }
+  .navbar .nav-logo img { height: 44px; }
+}
+
+/* Same header height on every page, so the logo and menu never jump */
+:root { --nav-height: 80px; }
+html { scrollbar-gutter: stable; }
+.navbar { height: var(--nav-height); border-bottom: 1px solid rgba(8,46,78,.09); }

@@ -1,0 +1,42 @@
+/* Phones: compact quote box (home page).
+   Small portrait with name and role beside it, quote underneath at full width. */
+@media (max-width: 640px) {
+  .home-journey .quote-rotator { padding: 16px 18px 6px; }
+  .quote-slide { grid-template-columns: 56px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 14px; row-gap: 12px; align-items: start; align-content: stretch; }
+  .quote-text { display: contents; }
+  .quote-slide img { grid-area: 1 / 1; order: 0; width: 56px; height: 70px; border-radius: 8px; }
+  .quote-slide figcaption { grid-area: 1 / 2; align-self: start; min-height: 0; margin: 0; padding-top: 5px; }
+  .quote-slide figcaption strong { font-size: 1.05rem; }
+  .quote-slide figcaption span { margin-top: 2px; font-size: .84rem; line-height: 1.35; text-wrap: balance; }
+  .quote-slide blockquote { grid-area: 2 / 1 / 3 / -1; margin: 0; font-size: 14px; line-height: 1.45; }
+  .quote-dots { margin-top: 4px; }
+  /* Even lines, so the last word is not left alone */
+  main .quote-slide:nth-child(2) blockquote { text-wrap: balance !important; }
+  /* The slides share one height, set by the longest quote (second slide).
+     The two shorter quotes are set slightly larger so they fill the same space. */
+  .quote-slide:not(:nth-child(2)) blockquote { font-size: 15px; line-height: 1.6; }
+}
+@media (min-width: 400px) and (max-width: 640px) {
+  .quote-slide blockquote { font-size: 15px; }
+  .quote-slide:not(:nth-child(2)) blockquote { font-size: 16px; line-height: 1.6; }
+}
+/* Smaller phones: the role stays short enough that the quote starts in the same place on every slide */
+@media (max-width: 373px) {
+  .quote-slide figcaption span { font-size: 12px; }
+}
+@media (max-width: 349px) {
+  .quote-slide figcaption { padding-top: 0; }
+}
+@media (min-width: 336px) and (max-width: 355px) {
+  .quote-slide:not(:nth-child(2)) blockquote { line-height: 1.5; }
+}
+@media (max-width: 335px), (min-width: 356px) and (max-width: 373px) {
+  .quote-slide:not(:nth-child(2)) blockquote { line-height: 1.7; }
+}
+/* Browsers do not balance quotes this long, so set the line width that keeps the last word company */
+@media (min-width: 336px) and (max-width: 343px) {
+  .quote-slide:nth-child(2) blockquote { max-width: 244px; }
+}
+@media (min-width: 350px) and (max-width: 373px) {
+  .quote-slide:nth-child(2) blockquote { max-width: 262px; }
+}

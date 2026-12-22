@@ -1,0 +1,47 @@
+/* Brand type, from the Fund's PowerPoint guide:
+   Logo: Bodoni MT · Headings: Bodoni 72 · Subheadings: Calibri Bold · Text: Georgia
+   Bodoni Moda (loaded from Google Fonts) stands in where Bodoni 72 or Bodoni MT is not installed. */
+:root {
+  --font-logo: "Bodoni MT", "Bodoni Moda", Didot, serif;
+  --font-heading: "Bodoni 72", "Bodoni Moda", Didot, serif;
+  --font-subheading: Calibri, Carlito, sans-serif;
+  --font-text: Georgia, "Times New Roman", serif;
+}
+
+/* Headings */
+h1:not(.landing-title), h2 {
+  font-family: var(--font-heading) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  word-spacing: .04em;
+}
+
+/* Subheadings */
+h3, h4, h5, h6 {
+  font-family: var(--font-subheading) !important;
+  font-weight: 700 !important;
+}
+
+/* Text */
+:is(p, li, blockquote, figcaption, .quote-text):not(.navbar *, .nav-menu *, .home-footer *, .team-role, .eyebrow, .home-eyebrow, .profile-kicker) {
+  font-family: var(--font-text) !important;
+}
+
+/* Logo wordmark in the footer */
+.home-footer .footer-identity strong { font-family: var(--font-logo); font-weight: 400; letter-spacing: 0; line-height: 1.1; }
+.home-footer .footer-identity span { margin-top: 3px !important; }
+/* Slightly shorter footer band */
+.home-footer { padding-top: 26px !important; padding-bottom: 26px !important; }
+@media (max-width: 640px) { .home-footer { padding-top: 24px !important; padding-bottom: 24px !important; } }
+
+/* Names under quotes read as subheadings */
+figcaption strong, .quote-name, .quote-author strong { font-family: var(--font-subheading) !important; font-weight: 700; }
+
+/* Phones: one side margin on every page, fuller lines, slightly smaller text */
+@media (max-width: 1259px) { .journey-community .community-card-content > p { text-wrap: pretty !important; } }
+@media (max-width: 640px) {
+  .content-section.team-page, .content-section.publications-page, .content-section.outreach-page, .placement-section { padding-left: 24px !important; padding-right: 24px !important; }
+  .outreach-page .outreach-copy { padding-left: 20px !important; padding-right: 20px !important; }
+  main p:not(.home-hero-deck), main li, main blockquote { text-wrap: pretty !important; }
+  main section:not(.home-hero) h2 + p, .landing-placements-heading > p, .partner-intro > p, .join-clean-intro > p, .profile-summary { font-size: 1rem !important; line-height: 1.6 !important; }
+}
