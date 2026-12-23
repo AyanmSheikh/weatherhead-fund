@@ -1,5 +1,10 @@
 /* Profile pages */
-.profile-card .profile-summary { font-size: .94rem !important; line-height: 1.65 !important; }
+.profile-card .profile-summary { font-size: 1.1rem !important; line-height: 1.6 !important; }
+/* Computers: every bio takes the same four lines of space, so the LinkedIn icon never moves between profiles */
+@media (min-width: 980px) {
+  .profile-card .profile-summary { min-height: 6.4em; }
+  .profile-card .profile-links { margin-top: 0; padding-top: 20px; }
+}
 
 /* Phones: small photo beside the name and details, with the bio at full width underneath */
 @media (max-width: 640px) {
