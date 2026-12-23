@@ -1,0 +1,32 @@
+/* Persistent homepage navigation */
+:root { --nav-height: 80px; }
+.navbar { position: fixed; inset: 0 0 auto; height: var(--nav-height); background: #fff; border-bottom: 1px solid rgba(8,46,78,.09); transition: box-shadow .25s ease; }
+.navbar.scrolled { background: rgba(255,255,255,.97); box-shadow: 0 4px 20px rgba(8,46,78,.10); }
+.navbar .nav-link, .navbar .nav-link:hover { color: #082e4e; }
+.navbar .nav-link::after { background: #356b86; }
+.navbar .nav-toggle { background: none; border: 0; padding: 10px; }
+.navbar .nav-toggle span { background: #082e4e; }
+.navbar :focus-visible { outline: 2px solid #356b86; outline-offset: 4px; }
+html { scroll-padding-top: var(--nav-height); }
+@media (prefers-reduced-motion: reduce) { .navbar { transition: none; } }
+@media (max-width: 768px) {
+  .navbar .nav-toggle, .navbar .nav-logo { position: relative; z-index: 2; }
+  .navbar .nav-menu {
+    top: var(--nav-height);
+    right: 0;
+    height: calc(100dvh - var(--nav-height));
+    padding: 20px;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    justify-content: flex-start;
+    gap: 22px;
+  }
+  .navbar .nav-menu.active {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .navbar .nav-dropdown-menu { background: transparent; }
+}

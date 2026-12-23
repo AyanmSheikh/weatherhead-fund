@@ -8,18 +8,27 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?version=compact-spacing">
+    <link rel="stylesheet" href="css/leadership-navigation.css?version=compact-spacing">
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site-navigation.css?v=header3">
+<link rel="stylesheet" href="css/home-footer.css?v=3">
+<link rel="stylesheet" href="css/join-clean.css?v=lines2">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/brand-type.css?v=10">
+    <link rel="stylesheet" href="css/phone-header.css?v=3">
+    <link rel="stylesheet" href="css/phone-headings.css?v=2">
+    <link rel="stylesheet" href="css/phone-footer.css?v=2">
 </head>
 
 <body>
     <nav class="navbar scrolled">
         <a href="index.html" class="nav-logo">
-            <img src="assets/images/logo.png" alt="Weatherhead Fund Logo">
+            <img src="assets/images/brand/weatherhead-mark-dark.png" alt="The Weatherhead Fund">
         </a>
         <div class="nav-toggle" id="navToggle">
             <span></span>
@@ -27,77 +36,38 @@
             <span></span>
         </div>
         <ul class="nav-menu" id="navMenu">
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li class="dropdown">
-                <a href="team.html" class="nav-link">Team</a>
-                <ul class="dropdown-content">
-                    <li><a href="team.html">Executive Board</a></li>
-                    <li><a href="vertical-heads.html">Vertical Heads</a></li>
-                </ul>
-            </li>
-            <li><a href="alumni.html" class="nav-link">Alumni</a></li>
-            <li><a href="internship-success.html" class="nav-link">Internship Success</a></li>
-            <li><a href="publications.html" class="nav-link">Publications</a></li>
-            <li><a href="for-firms.html" class="nav-link">For Firms</a></li>
-            <li><a href="join.html" class="nav-link active">Join / Apply</a></li>
-        </ul>
-    </nav>
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="executive-board.html" class="nav-link">Leadership</a></li>
+<li><details class="nav-more"><summary>More</summary><ul class="nav-more-links"><li><a href="publications.html">Publications</a></li><li><a href="for-firms.html">For Firms</a></li></ul></details></li>
+<li><a href="join.html" class="nav-link active nav-apply" aria-current="page">Join the Fund</a></li>
+</ul>
+</nav>
 
-    <div class="page-container join-page">
-        <section class="content-section">
-            <h1 class="text-center">Join Us</h1>
-
-            <div class="join-header-container">
-                <h3 class="cycle-title">Our next application cycle is Fall 2026</h3>
-                
-                <div class="social-links-join">
-                    <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer">FOLLOW US ON INSTAGRAM</a>
-                    <span class="divider">|</span>
-                    <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer">FOLLOW US ON LINKEDIN</a>
-                </div>
+    <main class="join-clean">
+        <header class="join-clean-intro">
+            <h1>Join the Weatherhead Fund</h1>
+            <p>Explore investing, build technical skills, and learn alongside other Case Western Reserve students.</p>
+            <div class="join-clean-actions">
+                <a class="join-clean-contact" href="mailto:weatherheadfund@case.edu?subject=Join%20the%20Weatherhead%20Fund%20Email%20List&amp;body=Hello%2C%0A%0APlease%20add%20me%20to%20the%20Weatherhead%20Fund%20general%20body%20email%20list.%0A%0AName%3A%20%0ACase%20email%3A%20%0A%0AThank%20you!">Join the email list ↗</a>
+                <a class="join-clean-secondary" href="mailto:weatherheadfund@case.edu?subject=Weatherhead%20Fund%20Recruitment">Contact us about recruiting ↗</a>
             </div>
-
-            <h2 class="faq-heading">Frequently Asked Questions</h2>
-            
-            <div class="faq-section">
-                <div class="faq-item">
-                    <div class="faq-question">What do we look for?</div>
-                    <div class="faq-answer">
-                        We look for a strong interest in financial markets and investing, analytical and problem-solving skills, and a fundamental commitment to learning and professional development. We place a high value on intellectual curiosity and intrinsic motivation. Freshmen and Sophomores are preferred.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">What does the recruitment process include?</div>
-                    <div class="faq-answer">
-                        We recruit new analysts at the beginning of each semester. The process involves a written application, a mandatory training season - covering accounting principles, valuation methods, and market analysis - and a series of interviews with our leadership members.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">Can I apply without any finance or economics background?</div>
-                    <div class="faq-answer">
-                        Yes, we encourage it. No prior financial experience or interest is required or expected. We teach our curriculum during our recruitment training assuming zero prior knowledge. Many of our most successful members entered the fund with no background in finance.
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <div class="faq-question">Do I have to major in finance or business to do well in the fund?</div>
-                    <div class="faq-answer">
-                        No, we do not expect any particular coursework from our applicants or members. Several of our current members, including leadership, do not major in finance or business.
-                    </div>
-                </div>
-
-            </div>
+            <p class="join-clean-note">Opens an email to request addition to the general body list.</p>
+        </header>
+        <section class="join-clean-faq" aria-labelledby="join-faq-title">
+            <h2 id="join-faq-title">Frequently asked questions</h2>
+            <details><summary>What do you look for?</summary><p>We value curiosity, analytical thinking, and a commitment to learning. First- and second-year students are encouraged to apply.</p></details>
+            <details><summary>What does recruitment include?</summary><p>We recruit at the start of each semester. The process includes a written application, training in accounting, valuation and market analysis, and interviews with Fund leadership.</p></details>
+            <details><summary>Can I apply without a finance background?</summary><p>Yes. Our training starts with the fundamentals, and many members join without prior finance experience.</p></details>
+            <details><summary>Do I need to major in finance or business?</summary><p>No. Students from all majors are welcome, and our leadership includes members from a range of academic backgrounds.</p></details>
         </section>
-    </div>
+    </main>
 
-    <div class="about-contact-section">
-        <h3>The Weatherhead Fund</h3>
-        <div class="about-contact-links">
-            <a href="mailto:weatherheadfund@case.edu">Email</a> | 
-            <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer">Instagram</a> | 
-            <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <div class="about-contact-section home-footer">
+        <div class="footer-identity"><strong>The Weatherhead Fund</strong><span>Weatherhead School of Management, Case Western Reserve University</span></div>
+        <div class="about-contact-links" aria-label="Contact and social links">
+            <a class="footer-social" href="mailto:weatherheadfund@case.edu"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Email the Fund</span></a>
+            <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="17.5" cy="6.8" r="1"/></svg><span>Instagram</span></a>
+            <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="LinkedIn"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><rect class="icon-fill" x="2" y="2" width="20" height="20" rx="3"/><path class="icon-white" d="M7 10v7M7 7v.1M11 17v-7m0 3c0-3 5-3 5 0v4"/></svg><span>LinkedIn</span></a>
         </div>
     </div>
 

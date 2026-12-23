@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile | The Weatherhead Fund</title>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?version=compact-spacing">
+    <link rel="stylesheet" href="css/leadership-navigation.css?version=compact-spacing">
+<style>
+.profile-page{max-width:980px;margin:150px auto 80px;padding:0 24px}.profile-back{color:var(--color-tertiary);font-weight:700}.profile-layout{display:grid;grid-template-columns:minmax(180px, .72fr) 1.6fr;gap:32px;align-items:start}.profile-portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 8%;border-radius:14px;background:#e6e7e8;filter:grayscale(1)}.profile-copy{min-width:0;display:flex;flex-direction:column;align-self:stretch}.profile-layout:not(:has(.profile-portrait)) .profile-copy{grid-column:1/-1}.profile-card{margin-top:24px;padding:clamp(24px,5vw,56px);background:#f7f8fa;border-radius:18px;border:1px solid rgba(8,46,78,.12)}.profile-kicker{margin-top:-6px;color:var(--color-tertiary);font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.profile-card h1{margin:7px 0 9px;color:var(--color-primary);text-align:left;font-size:clamp(2.2rem,5vw,3.6rem)}.profile-meta{display:flex;flex-wrap:wrap;min-height:1.5em;line-height:1.5;color:var(--color-tertiary);font-weight:700;margin-bottom:14px}.profile-card .profile-meta:empty{min-height:0;margin-bottom:-3px}.profile-meta span+span{display:inline-flex;align-items:center;margin-left:10px;padding-left:0;border-left:0}.profile-meta span+span::before{content:"";width:2px;height:1em;margin-right:10px;background:var(--color-secondary);border-radius:1px}.profile-summary{max-width:720px;margin:0;color:var(--color-text);font-size:1.1rem;line-height:1.7;text-wrap:pretty}.profile-bio-extra{margin-top:12px}.profile-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:25px;margin:auto 0 0;padding-top:20px}.profile-links a{color:var(--color-tertiary);font-weight:700;display:inline-flex;align-items:center;gap:9px;text-decoration:none}.profile-links a:hover span{text-decoration:underline}.profile-links svg{width:25px;height:25px;flex:none;display:block}.profile-links a{max-width:100%;min-width:0}.profile-links a span{overflow-wrap:anywhere}.profile-missing{padding:32px;background:#f7f8fa;border-radius:16px}@media(min-width:641px){.profile-copy{min-height:318px}}@media(min-width:980px){.profile-copy{min-height:305px}}@media(max-width:640px){.profile-card h1{margin:11px 0 12px}.profile-meta{flex-direction:column;margin-bottom:11px}.profile-links{padding-top:19px}.profile-meta span+span{margin-left:0;padding-left:0;border-left:0}.profile-meta span+span::before{display:none}.profile-page{margin-top:110px}.profile-layout{grid-template-columns:1fr;gap:22px}.profile-portrait{max-width:300px;aspect-ratio:1/1;object-position:top center}}
+</style>
+<link rel="stylesheet" href="css/site-navigation.css?v=header3">
+<link rel="stylesheet" href="css/home-footer.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/brand-type.css?v=10">
+    <link rel="stylesheet" href="css/phone-header.css?v=3">
+    <link rel="stylesheet" href="css/phone-headings.css?v=2">
+    <link rel="stylesheet" href="css/phone-footer.css?v=2">
+    <link rel="stylesheet" href="css/profile.css?v=5">
+</head>
+<body>
+<nav class="navbar scrolled"><a href="index.html" class="nav-logo"><img src="assets/images/brand/weatherhead-mark-dark.png" alt="The Weatherhead Fund"></a><button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button><ul class="nav-menu" id="navMenu">
+<li><a href="index.html" class="nav-link">Home</a></li>
+<li><a href="executive-board.html" class="nav-link active">Leadership</a></li>
+<li><details class="nav-more"><summary>More</summary><ul class="nav-more-links"><li><a href="publications.html">Publications</a></li><li><a href="for-firms.html">For Firms</a></li></ul></details></li>
+<li><a href="join.html" class="nav-link nav-apply">Join the Fund</a></li>
+</ul>
+</nav>
+<main class="profile-page">
+<a class="profile-back" href="executive-board.html">← Back to Leadership</a>
+<div id="profile-content" class="profile-missing" aria-live="polite">Profile not found.</div>
+</main>
+<div class="about-contact-section home-footer">
+        <div class="footer-identity"><strong>The Weatherhead Fund</strong><span>Weatherhead School of Management, Case Western Reserve University</span></div>
+        <div class="about-contact-links" aria-label="Contact and social links">
+            <a class="footer-social" href="mailto:weatherheadfund@case.edu"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Email the Fund</span></a>
+            <a href="https://www.instagram.com/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="17.5" cy="6.8" r="1"/></svg><span>Instagram</span></a>
+            <a href="https://www.linkedin.com/company/theweatherheadfund/" target="_blank" rel="noopener noreferrer" class="footer-social" title="LinkedIn"><svg class="linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><rect class="icon-fill" x="2" y="2" width="20" height="20" rx="3"/><path class="icon-white" d="M7 10v7M7 7v.1M11 17v-7m0 3c0-3 5-3 5 0v4"/></svg><span>LinkedIn</span></a>
+        </div>
+    </div>
+
+<script>
+/* Send the back link to whichever Leadership page the visitor came from */
+(() => {
+  const from = (document.referrer.match(/\/(vertical-heads|executive-board)(?:\.html)?(?:[?#]|$)/) || [])[1];
+  const back = document.querySelector('.profile-back');
+  if (!from) {
+    const ref = document.referrer && new URL(document.referrer);
+    if (ref && ref.origin === location.origin && /\/(index\.html)?$/.test(ref.pathname)) {
+      back.href = 'index.html#early-career-pathway';
+      back.textContent = '← Back to Home';
+    }
+    return;
+  }
+  back.href = from + '.html';
+  back.textContent = from === 'vertical-heads' ? '← Back to Vertical Heads' : '← Back to Executive Board';
+})();
+</script>
+<script src="js/profile-data.js?v=even7"></script>
+<script>
+const profiles=window.weatherheadProfiles||{};const key=new URLSearchParams(location.search).get('person');const p=profiles[key];const root=document.getElementById('profile-content');
+if(p){const linkedin=p.linkedin||(/^https:\/\/(www\.)?linkedin\.com\/in\//i.test(p.source||'')?p.source:'');document.title=`${p.name} | The Weatherhead Fund`;root.className='profile-card';root.innerHTML=`<div class="profile-layout">${p.photo?`<img class="profile-portrait" src="${p.photo}" alt="${p.name}">`:''}<div class="profile-copy"><div class="profile-kicker">${p.role}</div><h1>${p.name}</h1><div class="profile-meta">${[p.classYear,p.education || p.field].filter(Boolean).map(x=>`<span>${x}</span>`).join('')}</div><p class="profile-summary">${p.summary}</p>${p.experience?.length?`<p class="profile-summary profile-bio-extra">Experience: ${p.experience.join("; ")}.</p>`:""}<div class="profile-links">${linkedin?`<a class="profile-linkedin" href="${linkedin}" target="_blank" rel="noopener noreferrer" aria-label="${p.name} on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="currentColor"/><path fill="white" transform="translate(-1 .25)" d="M6 9h3v10H6zm1.5-4.5a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4zM11 9h3v1.4c.6-1 1.5-1.7 3.1-1.7 3 0 3.9 1.9 3.9 4.7V19h-3v-5c0-1.3-.2-2.6-1.8-2.6s-2.2 1.1-2.2 2.5V19h-3z"/></svg></a>`:''}${p.email?`<a class="profile-email" href="mailto:${p.email}">${p.email}</a>`:''}</div></div></div>`;
+/* Big letters carry a little empty space on their left; trim it so the name starts on the same line as the text around it */
+const name=root.querySelector('h1');const alignName=()=>{const c=document.createElement('canvas').getContext('2d');const s=getComputedStyle(name);c.font=`${s.fontWeight} 100px ${s.fontFamily}`;name.style.marginLeft=`${((c.measureText(p.name[0]).actualBoundingBoxLeft)/100+.04).toFixed(3)}em`;};alignName();document.fonts?.ready.then(alignName);}
+</script>
+<script>document.getElementById("navToggle").addEventListener("click",function(){const open=document.getElementById("navMenu").classList.toggle("active");this.setAttribute("aria-expanded",String(open));});</script>
+</body>
+</html>

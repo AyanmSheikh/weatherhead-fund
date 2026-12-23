@@ -2,15 +2,14 @@
 :root {
     --color-bg: #ffffff;
     --color-surface: #ffffff;
-    --color-text: #0f1b29;
-    --color-gold: #D4AF37; /* Classic gold */
-    --color-gold-hover: #b8962e;
+    --color-primary: #082E4E;
+    --color-secondary: #86BBD8;
+    --color-tertiary: #33658A;
     --color-gray-light: #f5f5f5;
-    --color-gray-medium: #888888;
-    --color-gray-dark: #333333;
+    --color-text: #333333;
     
-    --font-serif: 'Playfair Display', serif;
-    --font-sans: 'Inter', sans-serif;
+    --font-serif: Calibri, Carlito, sans-serif;
+    --font-sans: Calibri, Carlito, sans-serif;
     
     --container-width: 1200px;
     --nav-height: 120px;
@@ -58,12 +57,13 @@ img {
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
+    color: var(--color-primary);
     font-family: var(--font-serif);
     font-weight: 400;
     line-height: 1.2;
 }
 
-.text-gold { color: var(--color-gold); }
+.text-gold { color: var(--color-tertiary); }
 .text-center { text-align: center; }
 
 /* Navigation */
@@ -88,25 +88,16 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
 }
 
-.nav-logo img {
-    height: 96px;
-    display: block;
-}
-
-/* Logo is white — invert it to black when navbar is on a white background */
-.navbar.scrolled .nav-logo img {
-    filter: invert(1);
-}
-
-/* Hide logo on scroll without affecting layout: use opacity and transform only */
 .nav-logo {
-    display: inline-block;
-    transition: opacity 200ms ease, transform 200ms ease;
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
 }
-.nav-logo.hidden-on-scroll {
-    opacity: 0;
-    transform: translateY(-6px);
-    pointer-events: none;
+
+.nav-logo img {
+    display: block;
+    width: auto;
+    height: 56px;
 }
 
 .nav-toggle {
@@ -124,7 +115,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar.scrolled .nav-toggle span {
-    background: var(--color-text);
+    background: var(--color-primary);
 }
 
 .nav-menu {
@@ -136,8 +127,8 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.9rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: rgba(255, 255, 255, 0.8);
-    font-weight: 500;
+    color: rgba(255, 255, 255, 0.96);
+    font-weight: 700;
     position: relative;
 }
 
@@ -146,11 +137,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar.scrolled .nav-link {
-    color: rgba(15, 27, 41, 0.8);
+    color: var(--color-primary);
 }
 
 .navbar.scrolled .nav-link:hover, .navbar.scrolled .nav-link.active {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .nav-link::after {
@@ -165,7 +156,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar.scrolled .nav-link::after {
-    background: var(--color-text);
+    background: var(--color-secondary);
 }
 
 .nav-link:hover::after, .nav-link.active::after {
@@ -196,7 +187,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .dropdown-content a {
-    color: var(--color-text);
+    color: var(--color-primary);
     padding: 12px 20px;
     text-decoration: none;
     display: block;
@@ -208,7 +199,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .dropdown-content a:hover {
     background-color: var(--color-gray-light);
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
 .dropdown:hover .dropdown-content {
@@ -296,6 +287,102 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 0.5px;
 }
 
+.landing-placements {
+    padding: 38px 40px 34px;
+    background: #f7f8f9;
+    text-align: center;
+}
+
+.landing-placements-heading {
+    max-width: 100%;
+    margin: 0 auto 20px;
+}
+
+.landing-placements-eyebrow {
+    color: var(--color-tertiary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.landing-placements-heading h2 {
+    color: var(--color-primary);
+    font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+    margin: 0;
+}
+
+.landing-placements-logos {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    justify-items: stretch;
+    column-gap: 28px;
+    row-gap: 14px;
+}
+
+.landing-placement-tile {
+    width: 100%;
+    aspect-ratio: 2.45 / 1;
+    padding: 8px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(8, 46, 78, 0.11);
+    border-radius: 11px;
+    background: #fff;
+}
+
+.landing-placement-tile img {
+    display: block;
+    max-width: 97%;
+    max-height: 53px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    object-position: center center;
+    margin: auto;
+    filter: grayscale(100%);
+    opacity: 0.82;
+}
+
+.landing-placement-tile img[alt="Perella Weinberg Partners"],
+.landing-placement-tile img[alt="Stifel"] {
+    max-width: 88%;
+    max-height: 45px;
+}
+
+.landing-placement-tile img[alt="Piper Sandler"] {
+    max-width: 99%;
+    max-height: 59px;
+}
+
+.landing-placement-tile img[alt="Baird"] {
+    max-width: 79%;
+    max-height: 45px;
+}
+
+.landing-placements-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.landing-placements-link span {
+    color: var(--color-tertiary);
+    margin-left: 4px;
+}
+
+.landing-placements-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
 .audience-showcase {
     background: var(--color-bg);
     padding: 80px 40px 100px;
@@ -343,7 +430,7 @@ h1, h2, h3, h4, h5, h6 {
     width: 430px;
     background: #ffffff;
     color: var(--color-text);
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
     padding: 42px 40px;
     z-index: 2;
@@ -354,14 +441,14 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.45rem;
     margin-bottom: 12px;
     font-weight: 600;
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .showcase-copy p {
     font-size: 1rem;
     line-height: 1.6;
     margin-bottom: 16px;
-    color: var(--color-gray-medium);
+    color: var(--color-text);
 }
 
 .showcase-copy p:last-child {
@@ -369,14 +456,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .showcase-copy a {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     text-decoration: underline;
     text-underline-offset: 2px;
     font-weight: 500;
 }
 
 .showcase-copy a:hover {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .showcase-right .showcase-media {
@@ -446,16 +533,48 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 8px 30px rgba(0,0,0,0.1);
 }
 .dark-section .image-title {
-    color: var(--color-text);
+    color: var(--color-primary);
     font-size: 1.6rem;
     margin-bottom: 8px;
 }
 .dark-section .image-subtitle {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     line-height: 1.6;
 }
 
 @media (max-width: 768px) {
+    .landing-placements {
+        padding: 30px 20px 28px;
+    }
+
+    .landing-placements-heading h2 {
+        font-size: 1.25rem;
+    }
+
+    .landing-placements-logos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 18px;
+        row-gap: 12px;
+    }
+
+    .landing-placement-tile {
+        padding: 7px;
+    }
+
+    .landing-placement-tile img {
+        max-height: 38px;
+    }
+
+    .landing-placement-tile img[alt="Perella Weinberg Partners"],
+    .landing-placement-tile img[alt="Stifel"] {
+        max-height: 33px;
+    }
+
+    .landing-placement-tile img[alt="Piper Sandler"] {
+        max-width: 96%;
+        max-height: 42px;
+    }
+
     .audience-showcase {
         padding: 50px 20px 60px;
     }
@@ -531,12 +650,12 @@ h1, h2, h3, h4, h5, h6 {
     }
 
     .nav-menu.active .nav-link {
-        color: var(--color-text);
+        color: var(--color-primary);
     }
 
     .nav-menu.active .nav-link:hover,
     .nav-menu.active .nav-link.active {
-        color: var(--color-gold);
+        color: var(--color-tertiary);
     }
 
     .landing-title {
@@ -546,7 +665,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Footer */
 .site-footer {
-    background: #4a4a4a; /* lighter gray */
+    background: var(--color-primary);
     color: #ffffff;
     padding: 40px 20px;
     display: flex;
@@ -573,7 +692,7 @@ h1, h2, h3, h4, h5, h6 {
     margin: 0 6px;
     font-weight: 500;
 }
-.site-footer .footer-links span { color: #ccc; }
+.site-footer .footer-links span { color: var(--color-secondary); }
 .site-footer .social-icons {
     margin-top: 8px;
     display: flex;
@@ -600,7 +719,7 @@ h1, h2, h3, h4, h5, h6 {
     .site-footer .footer-title { font-size: 1.05rem; }
 }
     /* smaller logo on mobile */
-    .nav-logo img { height: 56px; }
+    .nav-logo img { height: 48px; }
 }
 
 /* =========================
@@ -613,7 +732,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .section-subtitle {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin-bottom: 70px;
 }
 
@@ -634,7 +753,7 @@ h1, h2, h3, h4, h5, h6 {
     display: block;
     width: 60%;
     height: 1px;
-    background: var(--color-gold);
+    background: var(--color-secondary);
     margin-top: 8px;
 }
 
@@ -665,7 +784,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .team-image {
     width: 100%;
-    height: 280px;
+    aspect-ratio: 4 / 5; /* same frame for every headshot */
     overflow: hidden; /* important */
     margin-bottom: 18px;
     border-radius: 2px;
@@ -674,9 +793,14 @@ h1, h2, h3, h4, h5, h6 {
 .team-image img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* ensures perfect cropping */
+    object-fit: cover;
+    object-position: center 12%;
+    filter: grayscale(1);
     display: block;
 }
+
+/* These portraits are pre-cropped to the same 4:5 frame and aligned head height. */
+.team-image img.consistent-headshot { object-position: center; }
 
 .team-image img[src*="Harach.png"] {
     object-position: center top;
@@ -693,25 +817,226 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .team-card h3 a {
-    color: var(--color-text);
+    color: var(--color-primary);
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 .team-card h3 a:hover {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
 .team-role {
     font-size: 0.85rem;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
-/* Make executive images slightly larger */
-.exec-grid .team-image {
-    height: 320px;
+/* Board: officers in the first row, other roles below */
+.lead-grid {
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 60px;
+}
+
+.board-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Verticals: head's photo beside the associates */
+.vertical-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px 50px;
+}
+
+.vertical-name {
+    font-size: 1.25rem;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(8, 46, 78, 0.12);
+}
+
+.vertical-body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.vertical-heads {
+    display: flex;
+    gap: 20px;
+}
+
+.vertical-associates {
+    flex: 1 1 120px;
+}
+
+.vertical-heads .team-card {
+    width: 180px;
+    text-align: left;
+}
+
+.vertical-heads h4 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.vertical-associates li {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.vertical-associates a:hover {
+    color: var(--color-tertiary);
+}
+
+.names-to-come {
+    font-size: 0.95rem;
+}
+
+.vertical-associates .vertical-title {
+    margin-bottom: 14px;
+}
+
+/* Previous vertical heads: pairs on top, single heads centered below */
+.head-groups {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px 48px;
+    margin-bottom: 60px;
+}
+
+.head-group {
+    flex: 0 0 calc((100% - 96px) / 3);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.head-group .vertical-title {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.head-cards {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.head-cards .team-card {
+    flex: 0 0 calc((100% - 16px) / 2);
+}
+
+/* Tabs for past terms */
+.term-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    margin-bottom: 40px;
+}
+
+.term-tab {
+    padding: 8px 0;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: none;
+    color: var(--color-tertiary);
+    font-family: var(--font-sans);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.term-tab:hover {
+    color: var(--color-primary);
+}
+
+.term-tab[aria-selected="true"] {
+    border-bottom-color: var(--color-primary);
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .head-groups {
+        gap: 40px 16px;
+    }
+
+    .head-group {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+
+    .head-group.head-pair {
+        flex-basis: 100%;
+    }
+
+    .head-group:not(.head-pair) .team-card {
+        flex-basis: 100%;
+    }
+
+    .lead-grid,
+    .board-grid,
+    .exec-grid,
+    .sector-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vertical-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-grid {
+        gap: 30px 16px;
+    }
+
+    .vertical-body {
+        gap: 20px;
+    }
+
+    .vertical-heads .team-card {
+        width: 140px;
+    }
+}
+
+/* Placeholder until a photo is provided */
+.team-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(134, 187, 216, 0.2);
+    color: var(--color-primary);
+    font-size: 0.95rem;
+}
+
+/* =========================
+   PREVIOUS LEADERSHIP
+========================= */
+
+.previous-leadership {
+    border-top: 1px solid rgba(8, 46, 78, 0.12);
+    padding-top: 60px;
+    margin-top: 100px;
+}
+
+.previous-term {
+    font-size: 1.4rem;
+    margin-bottom: 35px;
+}
+
+.previous-group {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+}
+
+.team-grid + .previous-group {
+    margin-top: 70px;
 }
 
 /* =========================
@@ -725,7 +1050,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .associate-column {
-    border-left: 1px solid rgba(15, 27, 41, 0.12);
+    border-left: 1px solid rgba(8, 46, 78, 0.12);
     padding-left: 20px;
 }
 
@@ -734,18 +1059,18 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 1px;
     text-transform: uppercase;
     margin-bottom: 20px;
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
 .associate-column li {
     font-size: 0.95rem;
     margin-bottom: 10px;
-    color: var(--color-gray-dark);
+    color: var(--color-text);
     transition: color 0.3s ease;
 }
 
 .associate-column li:hover {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 /* =========================
    JOIN PAGE
@@ -759,7 +1084,7 @@ h1, h2, h3, h4, h5, h6 {
     text-align: center;
     margin-bottom: 60px;
     padding-bottom: 40px;
-    border-bottom: 1px solid rgba(15, 27, 41, 0.1);
+    border-bottom: 1px solid rgba(8, 46, 78, 0.1);
 }
 
 .cycle-title {
@@ -781,15 +1106,15 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .social-links-join a {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
 .social-links-join a:hover {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .social-links-join .divider {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
 }
 
 .faq-heading {
@@ -815,11 +1140,11 @@ h1, h2, h3, h4, h5, h6 {
 .faq-question {
     font-weight: 600;
     font-size: 1.15rem;
-    color: var(--color-gold);
+    color: var(--color-tertiary);
 }
 
 .faq-answer {
-    color: var(--color-gray-dark);
+    color: var(--color-text);
     line-height: 1.7;
 }
 
@@ -834,7 +1159,7 @@ h1, h2, h3, h4, h5, h6 {
 .publications-block {
     margin-top: 28px;
     padding: 30px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #fafafa;
 }
@@ -847,7 +1172,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .publications-subtitle {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin-bottom: 22px;
 }
 
@@ -859,7 +1184,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .pitch-card {
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 8px;
     overflow: hidden;
     background: #ffffff;
@@ -868,7 +1193,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .pitch-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(212, 175, 55, 0.3);
+    border-color: var(--color-secondary);
 }
 
 .pitch-preview {
@@ -876,7 +1201,7 @@ h1, h2, h3, h4, h5, h6 {
     height: 200px;
     overflow: hidden;
     position: relative;
-    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    background: var(--color-primary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -894,7 +1219,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .pitch-preview-placeholder {
-    color: var(--color-gray-medium);
+    color: var(--color-secondary);
     font-size: 0.9rem;
     text-align: center;
     padding: 20px;
@@ -908,12 +1233,12 @@ h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-sans);
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--color-text);
+    color: var(--color-primary);
     margin-bottom: 8px;
 }
 
 .pitch-sector {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -923,18 +1248,18 @@ h1, h2, h3, h4, h5, h6 {
 .pitch-link {
     display: inline-flex;
     align-items: center;
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     font-weight: 500;
     font-size: 0.9rem;
     transition: color 0.3s ease;
 }
 
 .pitch-link:hover {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .pitch-link-disabled {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     pointer-events: none;
     cursor: default;
 }
@@ -945,16 +1270,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .pitch-list a {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     font-weight: 500;
 }
 
 .pitch-list a:hover {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .pitch-list .pitch-link-disabled {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     pointer-events: none;
     cursor: default;
 }
@@ -975,7 +1300,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .alumni-subtitle {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin: 14px 0 46px;
     max-width: 760px;
 }
@@ -989,7 +1314,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.3rem;
     font-weight: 600;
     margin-bottom: 18px;
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .alumni-logo-grid {
@@ -1001,7 +1326,7 @@ h1, h2, h3, h4, h5, h6 {
 .alumni-logo-item {
     height: 92px;
     padding: 16px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #f8f8f8;
     display: flex;
@@ -1034,7 +1359,7 @@ h1, h2, h3, h4, h5, h6 {
 .firms-section {
     margin-top: 28px;
     padding: 30px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #fafafa;
 }
@@ -1047,7 +1372,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .firms-section p {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
 }
 
 .firms-contact {
@@ -1055,16 +1380,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .firms-contact a {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     font-weight: 500;
 }
 
 .firms-contact a:hover {
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .firms-sponsor-note {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin-bottom: 16px;
 }
 
@@ -1076,12 +1401,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .firms-sponsor-item {
     height: 88px;
-    border: 1px dashed rgba(15, 27, 41, 0.2);
+    border: 1px dashed rgba(8, 46, 78, 0.2);
     border-radius: 4px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 0.8rem;
@@ -1096,13 +1421,17 @@ h1, h2, h3, h4, h5, h6 {
     max-width: 980px;
 }
 
+.landing-about-section {
+    scroll-margin-top: var(--nav-height);
+}
+
 .about-hero-card {
     margin-top: 30px;
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 24px;
     padding: 24px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #fafafa;
 }
@@ -1129,7 +1458,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .about-hero-text p,
 .about-section-card p {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin-bottom: 14px;
 }
 
@@ -1141,7 +1470,7 @@ h1, h2, h3, h4, h5, h6 {
 .about-section-card {
     margin-top: 22px;
     padding: 28px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #fafafa;
 }
@@ -1150,28 +1479,29 @@ h1, h2, h3, h4, h5, h6 {
 .about-full-image {
     margin-top: 30px;
     width: 100%;
-    height: 400px;
+    height: auto;
     overflow: hidden;
     border-radius: 2px;
 }
 
 .about-full-image img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
 }
 
 /* Bold pull-quote intro */
 .about-intro {
     margin-top: 40px;
     padding-left: 22px;
-    border-left: 3px solid var(--color-gold);
+    border-left: 3px solid var(--color-secondary);
 }
 
 .about-intro p {
     font-size: 1.12rem;
-    color: var(--color-gray-dark);
+    color: var(--color-text);
     line-height: 1.8;
 }
 
@@ -1180,14 +1510,14 @@ h1, h2, h3, h4, h5, h6 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     margin-top: 50px;
-    border-top: 1px solid rgba(15, 27, 41, 0.12);
-    border-bottom: 1px solid rgba(15, 27, 41, 0.12);
+    border-top: 1px solid rgba(8, 46, 78, 0.12);
+    border-bottom: 1px solid rgba(8, 46, 78, 0.12);
     padding: 34px 0;
 }
 
 .about-stat-item {
     text-align: center;
-    border-right: 1px solid rgba(15, 27, 41, 0.12);
+    border-right: 1px solid rgba(8, 46, 78, 0.12);
     padding: 0 20px;
 }
 
@@ -1199,7 +1529,7 @@ h1, h2, h3, h4, h5, h6 {
     display: block;
     font-family: var(--font-serif);
     font-size: 2.6rem;
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     line-height: 1;
     margin-bottom: 8px;
 }
@@ -1209,7 +1539,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.78rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--color-gray-medium);
+    color: var(--color-text);
 }
 
 /* Editorial text sections */
@@ -1219,7 +1549,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .about-text-section h2 {
     font-size: 1.6rem;
-    color: var(--color-text);
+    color: var(--color-primary);
     margin-bottom: 16px;
     position: relative;
     display: inline-block;
@@ -1230,12 +1560,12 @@ h1, h2, h3, h4, h5, h6 {
     display: block;
     width: 50%;
     height: 1px;
-    background: var(--color-gold);
+    background: var(--color-secondary);
     margin-top: 8px;
 }
 
 .about-text-section p {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     line-height: 1.8;
     font-size: 1rem;
 }
@@ -1259,7 +1589,7 @@ h1, h2, h3, h4, h5, h6 {
 .about-contact-section {
     margin-top: 60px;
     padding: 40px 24px;
-    background: var(--color-text);
+    background: var(--color-primary);
     text-align: center;
 }
 
@@ -1270,13 +1600,25 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 12px;
 }
 
+.footer-brand-mark {
+    display: block;
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+    margin: 0 auto 18px;
+}
+
 .about-contact-links {
-    color: rgba(255, 255, 255, 0.65);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 24px;
+    color: rgba(255, 255, 255, 0.75);
     font-size: 0.9rem;
 }
 
 .about-contact-links a {
-    color: var(--color-gold);
+    color: #fff;
     font-weight: 500;
 }
 
@@ -1305,7 +1647,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .outreach-copy p {
-    color: var(--color-gray-medium);
+    color: var(--color-text);
     margin-bottom: 20px;
     max-width: 56ch;
 }
@@ -1313,7 +1655,7 @@ h1, h2, h3, h4, h5, h6 {
 .outreach-copy,
 .outreach-form {
     padding: 30px;
-    border: 1px solid rgba(15, 27, 41, 0.1);
+    border: 1px solid rgba(8, 46, 78, 0.1);
     border-radius: 4px;
     background: #fafafa;
 }
@@ -1325,7 +1667,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .outreach-form label {
     font-size: 0.9rem;
-    color: var(--color-gray-dark);
+    color: var(--color-text);
 }
 
 .outreach-two-col {
@@ -1340,19 +1682,19 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
     background: #ffffff;
     color: var(--color-text);
-    border: 1px solid rgba(15, 27, 41, 0.2);
+    border: 1px solid rgba(8, 46, 78, 0.2);
     padding: 10px 12px;
     font-family: var(--font-sans);
     font-size: 0.95rem;
 }
 
 .outreach-page a {
-    color: var(--color-gold);
+    color: var(--color-tertiary);
     font-weight: 500;
 }
 
 .outreach-page a:hover {
-    color: #fff;
+    color: var(--color-primary);
 }
 
 .outreach-form textarea {
@@ -1361,10 +1703,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .outreach-form button {
+    font-family: var(--font-sans);
     justify-self: center;
     min-width: 120px;
     padding: 10px 22px;
-    background: #6b6b6b;
+    background: var(--color-primary);
     color: #fff;
     border: none;
     border-radius: 4px;
@@ -1373,7 +1716,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .outreach-form button:hover {
-    background: #7a7a7a;
+    background: var(--color-tertiary);
 }
 
 @media (max-width: 900px) {
@@ -1396,3 +1739,101 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
+
+/* Footer brand banner and linked contact marks */
+.footer-brand-panel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: min(320px, 86vw);
+    padding: 12px 18px;
+    margin: 0 auto 24px;
+    border-radius: 8px;
+    background: #fff;
+}
+.footer-brand-banner { display: block; width: 100%; height: auto; object-fit: contain; }
+.about-contact-links a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; }
+.about-contact-links svg { width: 20px; height: 20px; flex: 0 0 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.about-contact-links .icon-fill { fill: currentColor; stroke: none; }
+.about-contact-links .linkedin-icon .icon-fill { fill: currentColor; }
+.about-contact-links .linkedin-icon .icon-white { fill: none; stroke: var(--color-primary); stroke-width: 1.8; }
+
+/* Keep names and role labels level across executive-board cards. */
+.team-page .team-card { display: grid; grid-template-rows: auto minmax(2.5rem, auto) minmax(3rem, auto); }
+.team-page .team-card h3 { margin: 0; display: flex; align-items: center; justify-content: center; }
+.team-page .team-card .team-role { margin: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+
+
+
+/* Fine framing adjustments for the 2024 board portraits. */
+
+
+.team-image > img[src*="cooper-lyons-framed.jpg"]{transform:scale(1);transform-origin:center center}
+
+
+
+/* Rounded frames for people portraits */
+.team-image,
+.profile-page .profile-portrait {
+    border-radius: 32px;
+}
+.placement-person img,
+.placement-person .placement-initials,
+.testimonial-author > img,
+.testimonial-author .testimonial-shilpi-portrait,
+.community-participant img,
+.journey-portrait img,
+.community-portrait img {
+    border-radius: 10px;
+}
+
+.landing-page .home-internship-success .testimonial-author img,
+.landing-page .home-internship-success .testimonial-shilpi-portrait,
+.landing-page .journey-community .community-participant img,
+.landing-page .community-speaker-bio img {
+    border-radius: 10px;
+}
+
+/* Keep the portrait itself and its frame visibly rounded. */
+.team-image {
+    border-radius: 32px;
+    overflow: hidden;
+    clip-path: inset(0 round 32px);
+}
+.team-image > img {
+    border-radius: inherit;
+}
+@media (max-width: 768px) {
+    .team-image {
+        border-radius: 24px;
+        clip-path: inset(0 round 24px);
+    }
+}
+
+
+/* Compact vertical spacing */
+.content-section { padding-top: 48px; padding-bottom: 48px; }
+.content-section .section-subtitle { margin-bottom: 44px; }
+.team-page .team-grid { row-gap: 36px; }
+.team-page .team-image { margin-bottom: 12px; }
+.team-page .team-card { grid-template-rows: auto minmax(2.1rem, auto) minmax(2.5rem, auto); }
+.team-page .lead-grid { margin-bottom: 40px; }
+.team-page .previous-leadership { margin-top: 60px; padding-top: 38px; }
+.team-page .team-section-title { margin-bottom: 30px; }
+.team-page .previous-term { margin-bottom: 24px; }
+.team-page .team-grid + .previous-term { margin-top: 42px; }
+.team-page .head-groups { row-gap: 36px; }
+@media (max-width: 768px) {
+    .content-section { padding-top: 32px; padding-bottom: 32px; }
+    .content-section .section-subtitle { margin-bottom: 28px; }
+    .team-page .team-grid, .team-page .head-groups { row-gap: 24px; }
+    .team-page .previous-leadership { margin-top: 40px; padding-top: 26px; }
+}
+
+
+
+
+/* Align names and role starts across each row of vertical heads. */
+.team-page .sector-grid .team-card{display:grid;grid-template-rows:auto 2.25rem minmax(0,1fr);text-align:center}
+.team-page .sector-grid .team-card h3{margin:0;display:flex;align-items:center;justify-content:center;text-align:center}
+.team-page .sector-grid .team-card .team-role{display:block;align-self:start;margin:0!important;text-align:center}

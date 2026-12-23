@@ -1,0 +1,27 @@
+/* Phones: headings on one line, all at matching sizes.
+   One formula drives every page title and section heading. The page is 100vw wide with 24px
+   side margins, so the text width is 100vw - 48px; dividing by the width of the longest
+   heading (in ems, plus a little slack) gives the largest size that keeps it on one line. */
+@media (max-width: 640px) {
+  :root {
+    /* Fallback for older browsers: small enough for Bodoni Moda, which runs 22% wider than Bodoni 72 */
+    --phone-heading-size: min(2.05rem, calc((100vw - 48px) / 15.8));
+  }
+  /* Scales Bodoni Moda to the same width as Bodoni 72 (.533 is Bodoni 72's own ratio, so it is unchanged),
+     which lets both use a larger size: about 24px on a 375px phone */
+  @supports (font-size-adjust: ch-width .533) {
+    :root { --phone-heading-size: min(2.05rem, calc((100vw - 48px) / 13.6)); }
+    h1:not(.landing-title), h2 { font-size-adjust: ch-width .533; }
+  }
+
+  /* :not(#_) only raises priority above the id-based rules in home-redesign.css */
+  h1:not(.landing-title):not(#_), h2:not(#_) {
+    font-size: var(--phone-heading-size) !important;
+    line-height: 1.12 !important;
+    text-wrap: balance !important;
+  }
+
+  /* Same visible gap (about 16px) between every heading and its description */
+  h1:not(.landing-title):not(#_):has(+ p), h2:not(#_):not(.publication-term *):has(+ p) { margin-bottom: calc(9px - .229em) !important; }
+  h1:not(.landing-title):not(#_) + p, h2:not(#_) + p:not(.publication-term *) { margin-top: 0 !important; }
+}

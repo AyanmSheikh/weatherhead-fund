@@ -4,7 +4,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (navToggle && navMenu) {
         navToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
+            const isOpen = navMenu.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
 
             const spans = navToggle.querySelectorAll('span');
             spans.forEach(span => span.classList.toggle('active'));
@@ -26,5 +27,51 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         };
         window.addEventListener('scroll', updateNav, { passive: true });
+    }
+
+    // Past leadership: one tab per term, shown once there are two or more terms.
+    const terms = document.querySelectorAll('.previous-term-block');
+    if (terms.length > 1) {
+        const tabList = document.createElement('div');
+        tabList.className = 'term-tabs';
+        tabList.setAttribute('role', 'tablist');
+        tabList.setAttribute('aria-label', 'Past terms');
+
+        const tabs = [...terms].map((term, i) => {
+            const tab = document.createElement('button');
+            tab.type = 'button';
+            tab.className = 'term-tab';
+            tab.id = `term-tab-${i}`;
+            tab.textContent = term.dataset.term;
+            tab.setAttribute('role', 'tab');
+            tab.setAttribute('aria-controls', `term-panel-${i}`);
+            term.id = `term-panel-${i}`;
+            term.setAttribute('role', 'tabpanel');
+            term.setAttribute('aria-labelledby', tab.id);
+            const heading = term.querySelector('.previous-term');
+            if (heading) heading.hidden = true;
+            tab.addEventListener('click', () => select(i));
+            tabList.append(tab);
+            return tab;
+        });
+
+        const select = (active) => {
+            tabs.forEach((tab, i) => {
+                tab.setAttribute('aria-selected', String(i === active));
+                tab.tabIndex = i === active ? 0 : -1;
+                terms[i].hidden = i !== active;
+            });
+        };
+
+        tabList.addEventListener('keydown', (e) => {
+            const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+            if (!step) return;
+            const next = (tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length;
+            select(next);
+            tabs[next].focus();
+        });
+
+        terms[0].before(tabList);
+        select(0);
     }
 });

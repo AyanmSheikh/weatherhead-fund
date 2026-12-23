@@ -1,0 +1,37 @@
+/* Phones: section descriptions at one size, two lines at most, and tighter space between sections (home page) */
+@media (max-width: 640px) {
+  .landing-page {
+    --section-text: clamp(13px, 3.74vw, 14px);
+    --section-space: 20px;  /* visible space above and below every divider line, under the photo and above the footer */
+    --intro-space: 18px;    /* description to boxes */
+    /* Headings carry about .2em of blank space above their capitals; taking it off makes the space look equal */
+    --section-top: calc(var(--section-space) - .2 * var(--phone-heading-size));
+  }
+
+  /* :not(#_) only raises priority above the !important rules in the other files */
+
+  /* Space between sections */
+  .landing-page:not(#_) .landing-placements { padding-top: var(--section-top) !important; padding-bottom: var(--section-space) !important; }
+  .landing-page:not(#_) .home-journey { padding-top: 0; padding-bottom: var(--section-space); }
+  .landing-page:not(#_) .home-journey :is(.journey-intro, .home-career, .journey-community, .home-internship-success) { margin-top: var(--section-space); padding-top: var(--section-top); }
+  .landing-page:not(#_) .home-journey .journey-intro { margin-top: 0; }
+
+  /* Descriptions */
+  .landing-page:not(#_) :is(.landing-placements-heading, .journey-intro, .career-intro, .journey-community, .home-internship-success) > h2:not(#_) { margin-bottom: calc(10.6px - .229em) !important; }
+  .landing-page:not(#_) :is(.landing-placements-heading, .journey-intro, .career-intro, .journey-community, .home-internship-success) > h2 + p {
+    margin-bottom: 0;
+    font-size: var(--section-text) !important;
+    line-height: 1.5 !important;
+    text-wrap: balance !important;
+  }
+
+  /* Description to boxes */
+  .landing-page:not(#_) :is(.landing-placements-heading, .journey-intro, .career-intro) { margin-bottom: var(--intro-space); }
+  .landing-page:not(#_) :is(.community-grid, .quote-rotator) { margin-top: var(--intro-space); }
+
+  /* Training, Investing and Mentorship cards */
+  .landing-page:not(#_) .journey-steps { gap: 12px; }
+  .landing-page:not(#_) .journey-step { padding: 14px 18px; }
+  .landing-page:not(#_) .journey-step h3 { margin-bottom: 4px; font-size: 1.2rem; }
+  .landing-page:not(#_) .journey-step p { max-width: 21.5em; font-size: var(--section-text); line-height: 1.5; text-wrap: balance !important; }
+}

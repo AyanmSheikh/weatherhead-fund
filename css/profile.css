@@ -1,0 +1,24 @@
+/* Profile pages */
+.profile-card .profile-summary { font-size: 1.1rem !important; line-height: 1.6 !important; }
+/* Computers: every bio takes the same four lines of space, so the LinkedIn icon never moves between profiles */
+@media (min-width: 980px) {
+  .profile-card .profile-summary { min-height: 6.4em; }
+  .profile-card .profile-links { margin-top: 0; padding-top: 20px; }
+}
+
+/* Phones: small photo beside the name and details, with the bio at full width underneath */
+@media (max-width: 640px) {
+  /* Short profiles: keep the footer at the bottom of the screen */
+  body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+  .profile-page { box-sizing: border-box; width: 100%; flex: 1 0 auto; margin-bottom: 40px; }
+  .profile-card { margin-top: 16px; padding: 20px 18px; }
+  .profile-layout { grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: auto auto auto 1fr auto auto auto; column-gap: 16px; row-gap: 0; align-items: start; }
+  .profile-copy { display: contents; }
+  .profile-portrait { grid-area: 1 / 1 / 5 / 2; width: 96px; aspect-ratio: 4/5; object-position: center; border-radius: 14px !important; }
+  .profile-kicker { grid-area: 1 / 2; margin: -2px 0 0; font-size: .7rem; line-height: 1.35; letter-spacing: .08em; text-wrap: balance; }
+  .profile-card h1:not(#_):not(.landing-title) { grid-area: 2 / 2; margin-top: 3px !important; margin-bottom: 5px !important; font-size: min(1.45rem, 5.9vw) !important; line-height: 1.1 !important; }
+  .profile-card .profile-meta { grid-area: 3 / 2; margin: 0; min-height: 0; font-size: .84rem; line-height: 1.4; text-wrap: balance; }
+  .profile-card .profile-summary { grid-column: 1 / -1; grid-row: 5; max-width: none; margin-top: 14px; font-size: .84rem !important; line-height: 1.6 !important; }
+  .profile-card .profile-bio-extra { grid-row: 6; margin-top: 8px; }
+  .profile-links { grid-column: 1 / -1; grid-row: 7; margin: 0; padding-top: 12px; font-size: .84rem; }
+}
